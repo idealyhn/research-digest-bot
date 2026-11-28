@@ -19,7 +19,7 @@
      0
     ],
     "arxiv-robotics": [
-     378,
+     248,
      0
     ],
     "bostondynamics-blog": [
@@ -47,8 +47,8 @@
      0
     ],
     "gh-deepmind": [
-     63,
-     1
+     64,
+     0
     ],
     "gh-isaac-sim": [
      12,
@@ -56,18 +56,18 @@
     ],
     "gh-meta": [
      71,
-     3
+     0
     ],
     "gh-nvidia": [
-     74,
-     3
+     72,
+     1
     ],
     "gh-nvlabs": [
      63,
      0
     ],
     "gh-physical-intelligence": [
-     7,
+     6,
      0
     ],
     "gh-releases-gr00t": [
@@ -148,19 +148,19 @@
     ],
     "unitree-youtube": [
      15,
-     1
+     0
     ]
    },
    "errors": {},
-   "items_posted": 6,
-   "run": "2026-11-27T22:41:45+00:00",
+   "items_posted": 0,
+   "run": "2026-11-28T22:42:13+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-11-27T22:41:45.348619+00:00"
+  "last_run": "2026-11-28T22:42:13.150772+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -5893,6 +5893,7 @@
     "gh:nvidia/go-nvml": "2026-11-05T23:00:01+00:00",
     "gh:nvidia/gpu-driver-container": "2026-10-01T05:51:05+00:00",
     "gh:nvidia/gpu-operator": "2026-10-01T23:00:01+00:00",
+    "gh:nvidia/greenlit": "2026-11-28T23:00:01+00:00",
     "gh:nvidia/halos-outside-in-safety": "2026-10-22T23:00:01+00:00",
     "gh:nvidia/harmonizer": "2026-11-04T23:00:01+00:00",
     "gh:nvidia/holodeck": "2026-10-10T23:00:01+00:00",
@@ -7636,6 +7637,7 @@
     "https://www.youtube.com/shorts/oF2xi9BaHco": "2026-11-23T23:00:01+00:00",
     "https://www.youtube.com/shorts/pHQcVJrHveA": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/shorts/pheCh2nQPjQ": "2026-11-06T23:00:01+00:00",
+    "https://www.youtube.com/shorts/qPSI_u2aGTA": "2026-11-28T23:00:01+00:00",
     "https://www.youtube.com/shorts/rRXdkLTVPGQ": "2026-10-20T23:00:01+00:00",
     "https://www.youtube.com/shorts/rg6gRXwHaS8": "2026-10-30T23:00:01+00:00",
     "https://www.youtube.com/shorts/roVDIuW_6HI": "2026-10-15T23:00:01+00:00",
