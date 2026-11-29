@@ -19,7 +19,7 @@
      0
     ],
     "arxiv-robotics": [
-     248,
+     114,
      0
     ],
     "bostondynamics-blog": [
@@ -56,10 +56,10 @@
     ],
     "gh-meta": [
      71,
-     0
+     1
     ],
     "gh-nvidia": [
-     72,
+     73,
      1
     ],
     "gh-nvlabs": [
@@ -152,15 +152,15 @@
     ]
    },
    "errors": {},
-   "items_posted": 0,
-   "run": "2026-11-28T22:42:13+00:00",
+   "items_posted": 2,
+   "run": "2026-11-29T22:41:45+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-11-28T22:42:13.150772+00:00"
+  "last_run": "2026-11-29T22:41:45.684583+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -5701,6 +5701,7 @@
     "gh:facebookresearch/mjepa": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/mmf": "2026-10-06T23:00:01+00:00",
     "gh:facebookresearch/mobile-vision": "2026-10-21T23:00:01+00:00",
+    "gh:facebookresearch/mobilellm": "2026-11-29T23:00:01+00:00",
     "gh:facebookresearch/modality-maturity-index": "2026-10-06T23:00:01+00:00",
     "gh:facebookresearch/moe_vie": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/momentum": "2026-09-30T17:33:00+00:00",
@@ -5893,6 +5894,7 @@
     "gh:nvidia/go-nvml": "2026-11-05T23:00:01+00:00",
     "gh:nvidia/gpu-driver-container": "2026-10-01T05:51:05+00:00",
     "gh:nvidia/gpu-operator": "2026-10-01T23:00:01+00:00",
+    "gh:nvidia/graphics-overlay.nix": "2026-11-29T23:00:01+00:00",
     "gh:nvidia/greenlit": "2026-11-28T23:00:01+00:00",
     "gh:nvidia/halos-outside-in-safety": "2026-10-22T23:00:01+00:00",
     "gh:nvidia/harmonizer": "2026-11-04T23:00:01+00:00",
@@ -7618,6 +7620,7 @@
     "https://www.youtube.com/shorts/IOcODanTpN0": "2026-11-13T23:00:01+00:00",
     "https://www.youtube.com/shorts/MLHcSiNVIto": "2026-10-26T23:00:01+00:00",
     "https://www.youtube.com/shorts/OZ5KXB6kHUg": "2026-11-10T23:00:01+00:00",
+    "https://www.youtube.com/shorts/Qr4xU7lJi7o": "2026-11-29T23:00:01+00:00",
     "https://www.youtube.com/shorts/To27EtSUGbM": "2026-10-15T23:00:01+00:00",
     "https://www.youtube.com/shorts/UGjOg3VRC7s": "2026-10-11T23:00:01+00:00",
     "https://www.youtube.com/shorts/UPmU8AG_548": "2026-09-30T23:00:01+00:00",
