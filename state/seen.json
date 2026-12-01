@@ -18,10 +18,6 @@
      16,
      0
     ],
-    "arxiv-robotics": [
-     193,
-     193
-    ],
     "bostondynamics-blog": [
      12,
      0
@@ -32,11 +28,11 @@
     ],
     "deepmind-blog": [
      100,
-     0
+     2
     ],
     "deepmind-youtube": [
      15,
-     0
+     1
     ],
     "figure-news": [
      21,
@@ -47,23 +43,23 @@
      0
     ],
     "gh-deepmind": [
-     63,
-     2
+     64,
+     0
     ],
     "gh-isaac-sim": [
      12,
      0
     ],
     "gh-meta": [
-     72,
+     70,
      1
     ],
     "gh-nvidia": [
-     72,
-     5
+     74,
+     4
     ],
     "gh-nvlabs": [
-     63,
+     64,
      0
     ],
     "gh-physical-intelligence": [
@@ -92,7 +88,7 @@
     ],
     "google-research-blog": [
      100,
-     1
+     0
     ],
     "hf-lerobot": [
      40,
@@ -100,19 +96,19 @@
     ],
     "hf-nvidia": [
      80,
-     4
+     3
     ],
     "meta-ai-blog": [
-     60,
-     0
+     100,
+     1
     ],
     "nvidia-blog": [
      18,
-     0
+     10
     ],
     "nvidia-developer-blog": [
      100,
-     1
+     4
     ],
     "nvidia-gear": [
      2,
@@ -124,43 +120,45 @@
     ],
     "nvidia-youtube": [
      15,
-     1
+     8
     ],
     "openai-news": [
-     1433,
-     3
+     1434,
+     1
     ],
     "pi-blog": [
      30,
      0
     ],
     "skild-blog": [
-     13,
-     0
+     14,
+     1
     ],
     "tesla-optimus-youtube": [
      15,
-     1
+     2
     ],
     "tri-news": [
-     59,
-     0
+     100,
+     1
     ],
     "unitree-youtube": [
      15,
      0
     ]
    },
-   "errors": {},
-   "items_posted": 10,
-   "run": "2026-11-30T22:41:45+00:00",
+   "errors": {
+    "arxiv-robotics": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+OR+%28%28cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.AI%29+AND+%28abs%3Arobot+OR+abs%3Arobots+OR+abs%3Arobotic+OR+abs%3Ahumanoid+OR+abs%3Aembodied%29%29&sortBy=submittedDate&sortOrder=descending&start=0&max_r"
+   },
+   "items_posted": 16,
+   "run": "2026-12-01T22:42:37+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-11-30T22:41:45.966254+00:00"
+  "last_run": "2026-12-01T22:42:37.412479+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -245,6 +243,8 @@
   },
   "arxiv-robotics": {
    "bootstrapped": "2026-09-30T22:46:03+00:00",
+   "fail_streak": 1,
+   "failing_since": "2026-12-01T22:42:52+00:00",
    "seen": {
     "arxiv:2609.32236": "2026-09-30T22:46:03+00:00",
     "arxiv:2609.32239": "2026-09-30T22:46:03+00:00",
@@ -5460,6 +5460,7 @@
     "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types": "2026-10-22T23:00:01+00:00",
     "https://deepmind.google/blog/build-with-nano-banana-pro-our-gemini-3-pro-image-model": "2026-09-30T17:33:00+00:00",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-01T23:00:01+00:00",
     "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/decoupled-diloco": "2026-09-30T17:33:00+00:00",
@@ -5545,6 +5546,7 @@
     "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/revealing-a-key-protein-behind-heart-disease": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech": "2026-09-30T17:33:00+00:00",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-01T23:00:01+00:00",
     "https://deepmind.google/blog/securing-the-future-of-ai-agents": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view": "2026-09-30T17:33:00+00:00",
@@ -5564,9 +5566,11 @@
     "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control": "2026-09-30T17:33:00+00:00",
     "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks": "2026-09-30T17:33:00+00:00",
     "t:acceleratingthesearchforantimicrobialpeptideswithgoogleantigravity": "2026-10-15T23:00:01+00:00",
+    "t:accuratescientificdatacurationandcitationverificationwithgoogleantigravity": "2026-12-01T23:00:01+00:00",
     "t:agenticcheminformaticswithgoogleantigravity": "2026-11-03T23:00:01+00:00",
     "t:alphagenome2decipheringhowcellsreaddnatobetterunderstanddisease": "2026-11-11T23:00:01+00:00",
     "t:beyondtreecovermappingtheworldsforesttypes": "2026-10-22T23:00:01+00:00",
+    "t:cellgemmapredictingcellresponsestohelpacceleratecancerresearch": "2026-12-01T23:00:01+00:00",
     "t:developinggemini4argonresponsiblyandsafely": "2026-10-13T23:00:01+00:00",
     "t:embeddinggemma2anopenlightweightmultimodalembeddingmodel": "2026-10-06T23:00:01+00:00",
     "t:findingfasterquantumalgorithmswithagentsandformalverification": "2026-11-23T23:00:01+00:00",
@@ -5605,6 +5609,7 @@
     "https://www.youtube.com/watch?v=K8rdrWQRd20": "2026-11-24T23:00:01+00:00",
     "https://www.youtube.com/watch?v=LVEfFyijQ2c": "2026-10-15T23:00:01+00:00",
     "https://www.youtube.com/watch?v=O9-650iHAls": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/watch?v=OMJP67YRNXc": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=O_EWbnkjXdk": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=U0aToL5C-bQ": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=_6jZlnRsXXQ": "2026-09-30T17:33:00+00:00",
@@ -5919,6 +5924,7 @@
     "gh:facebookresearch/param": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/parq": "2026-10-23T23:00:01+00:00",
     "gh:facebookresearch/pearl": "2026-10-21T23:00:01+00:00",
+    "gh:facebookresearch/prism": "2026-12-01T23:00:01+00:00",
     "gh:facebookresearch/privacyguard": "2026-11-03T23:00:01+00:00",
     "gh:facebookresearch/programbench": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/project_superdex": "2026-09-30T17:33:00+00:00",
@@ -6042,12 +6048,14 @@
     "gh:nvidia/cudnn-frontend": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cuembed": "2026-10-09T23:00:01+00:00",
     "gh:nvidia/cuequivariance": "2026-10-11T23:00:01+00:00",
+    "gh:nvidia/cugeo": "2026-12-01T23:00:01+00:00",
     "gh:nvidia/cuml": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cuopt": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cuopt-examples": "2026-10-03T23:30:47+00:00",
     "gh:nvidia/cuopt-jupyter": "2026-11-24T23:00:01+00:00",
     "gh:nvidia/cuphoton": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cupotential": "2026-11-16T23:00:01+00:00",
+    "gh:nvidia/curf": "2026-12-01T23:00:01+00:00",
     "gh:nvidia/cuspa": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cutile-python": "2026-10-03T23:30:47+00:00",
     "gh:nvidia/cutlass": "2026-11-30T23:00:01+00:00",
@@ -6085,6 +6093,7 @@
     "gh:nvidia/garak": "2026-10-09T23:00:01+00:00",
     "gh:nvidia/gdbscripts": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/gdrcopy": "2026-11-14T23:00:01+00:00",
+    "gh:nvidia/geonemo": "2026-12-01T23:00:01+00:00",
     "gh:nvidia/gfmbench-api": "2026-10-11T23:00:01+00:00",
     "gh:nvidia/go-dcgm": "2026-11-23T23:00:01+00:00",
     "gh:nvidia/go-nvlib": "2026-10-11T23:00:01+00:00",
@@ -6131,6 +6140,7 @@
     "gh:nvidia/model-distillation-finetuning-recipes": "2026-11-10T23:00:01+00:00",
     "gh:nvidia/model-distillation-recipes": "2026-10-20T23:00:01+00:00",
     "gh:nvidia/model-optimizer": "2026-09-30T17:33:00+00:00",
+    "gh:nvidia/model-risk-bench": "2026-12-01T23:00:01+00:00",
     "gh:nvidia/multi-storage-client": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/nautobot-app-consumables": "2026-11-27T23:00:01+00:00",
     "gh:nvidia/nautobot-app-fsus": "2026-11-10T23:00:01+00:00",
@@ -6776,6 +6786,7 @@
     "hf:datasets:nvidia/isaacsim-assets": "2026-10-26T23:00:01+00:00",
     "hf:datasets:nvidia/nemo-gym-conversational-tool-use-assets": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/nemo-gym-enterpriseops-assets": "2026-09-30T17:33:00+00:00",
+    "hf:datasets:nvidia/nemoskills-math": "2026-12-01T23:00:01+00:00",
     "hf:datasets:nvidia/nemotron-content-visafe-v1": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/nemotron-image-training-v3.5": "2026-10-15T23:00:01+00:00",
     "hf:datasets:nvidia/nemotron-imo-bench": "2026-09-30T17:33:00+00:00",
@@ -6835,6 +6846,7 @@
     "hf:datasets:nvidia/video-to-data-object-assets": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/video-to-data-robot-dexterity-task-library-and-dataset": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/video_to_data_challenge": "2026-09-30T17:33:00+00:00",
+    "hf:models:nvidia/aerial-isac-neural-mti": "2026-12-01T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_pick_ssd_n17_40000": "2026-10-09T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_pick_ssd_n17_58000": "2026-10-09T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_pick_ssd_n2_1120": "2026-10-10T23:00:01+00:00",
@@ -6910,6 +6922,7 @@
     "hf:models:nvidia/nemotron-3.5-embed-8b-bf16": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/nemotron-3.5-embed-8b-nvfp4": "2026-11-30T23:00:01+00:00",
     "hf:models:nvidia/nemotron-3.5-rerank-1b-bf16": "2026-11-25T23:00:01+00:00",
+    "hf:models:nvidia/nemotron-3.5-rerank-1b-nvfp4": "2026-12-01T23:00:01+00:00",
     "hf:models:nvidia/nemotron-3.5-rerank-8b-bf16": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/nemotron-3.5-rerank-8b-nvfp4": "2026-11-30T23:00:01+00:00",
     "hf:models:nvidia/nemotron-labs-sigma-distill-3b-nfe16": "2026-11-16T23:00:01+00:00",
@@ -7048,6 +7061,7 @@
     "gnews:howonekenyanstartupisworkingtosolvelocalchallengeswithllama": "2026-10-04T23:00:01+00:00",
     "gnews:howtofinetunefocusoneffectivedatasets": "2026-10-01T05:50:27+00:00",
     "gnews:howtudresdenisadvancingprecisiononcologyandtransforminghealthcareai": "2026-11-23T23:00:01+00:00",
+    "gnews:howupworkhelpsfreelancerswinmoreworkwithllama": "2026-12-01T23:00:01+00:00",
     "gnews:howvirgoisusingdinov2toanalyzeendoscopyvideosforprecisionmedicine": "2026-10-01T05:50:27+00:00",
     "gnews:ijepathefirstaimodelbasedonyannlecunsvisionformorehumanlikeai": "2026-10-18T23:00:01+00:00",
     "gnews:imagebindholisticailearningacrosssixmodalities": "2026-10-01T05:50:27+00:00",
@@ -7214,6 +7228,7 @@
     "t:howonekenyanstartupisworkingtosolvelocalchallengeswithllama": "2026-10-04T23:00:01+00:00",
     "t:howtofinetunefocusoneffectivedatasets": "2026-10-01T05:50:27+00:00",
     "t:howtudresdenisadvancingprecisiononcologyandtransforminghealthcareai": "2026-11-23T23:00:01+00:00",
+    "t:howupworkhelpsfreelancerswinmoreworkwithllama": "2026-12-01T23:00:01+00:00",
     "t:howvirgoisusingdinov2toanalyzeendoscopyvideosforprecisionmedicine": "2026-10-01T05:50:27+00:00",
     "t:ijepathefirstaimodelbasedonyannlecunsvisionformorehumanlikeai": "2026-10-18T23:00:01+00:00",
     "t:imagebindholisticailearningacrosssixmodalities": "2026-10-01T05:50:27+00:00",
@@ -7326,7 +7341,10 @@
     "https://blogs.nvidia.com/blog/ai-recycling-startups": "2026-11-11T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/ai-security-agent-stack": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/ai-semiconductor-fabs": "2026-11-03T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": "2026-12-01T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026": "2026-09-30T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/childrens-hospital-open-source-ai-cardiac-care": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications": "2026-11-03T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai": "2026-09-30T17:33:00+00:00",
@@ -7363,10 +7381,13 @@
     "https://blogs.nvidia.com/blog/geforce-now-thursday-october-2026-games-list": "2026-10-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero": "2026-10-29T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming": "2026-11-12T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": "2026-12-01T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/geonemo-open-toolkit": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/germany-wants-to-lead-the-world-in-industrial-ai-how-nvidia-will-help": "2026-10-19T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure": "2026-10-21T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast": "2026-10-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote": "2026-10-21T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams": "2026-11-13T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/ian-buck-sc26": "2026-11-17T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics": "2026-09-30T17:33:00+00:00",
@@ -7379,6 +7400,7 @@
     "https://blogs.nvidia.com/blog/lambda-photonics": "2026-11-16T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync": "2026-10-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync": "2026-10-21T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-software-updates": "2026-10-13T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games": "2026-10-28T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite": "2026-10-15T23:00:01+00:00",
@@ -7396,6 +7418,7 @@
     "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": "2026-11-23T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/ocp-global-summit-vera-rubin-scale-ai-factories": "2026-10-12T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/open-model-risk-management-framework": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/open-models-europe-industry": "2026-10-21T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/open-protein-dataset": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia": "2026-10-27T23:00:01+00:00",
@@ -7411,11 +7434,14 @@
     "https://blogs.nvidia.com/blog/telecom-operators-open-models": "2026-10-06T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/uk-air-pollution-research-earth-2": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/uk-ecosystem-deployment": "2026-10-14T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": "2026-12-01T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents": "2026-11-05T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference": "2026-09-30T17:33:00+00:00",
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T23:00:01+00:00",
     "t:aidayseoulbringstogetherkoreasindustryleadersstartupsanddevelopercommunities": "2026-11-16T23:00:01+00:00",
     "t:aiischanginghowsemiconductorfabswork": "2026-11-03T23:00:01+00:00",
     "t:allsystemsgoglobalpcappecosystemreadyfornvidiartxspark": "2026-10-13T23:00:01+00:00",
+    "t:americasindustrialexpansionaccelerateswithnvidiaandpartnerssupportingchipproductionjobsandlocalsuppliers": "2026-12-01T23:00:01+00:00",
     "t:anewdawninthecloudwarhammer40000dawnofwariviscomingtogeforcenow": "2026-11-12T23:00:01+00:00",
     "t:bethereforthebeginningcelebratethelaunchofnvidiartxspark": "2026-10-15T23:00:01+00:00",
     "t:bringingthesparktoeuropelocalintelligencepowersnextwaveofagents": "2026-10-21T23:00:01+00:00",
@@ -7429,6 +7455,7 @@
     "t:europesindustrialleadersreinventengineeringandmanufacturingwithnvidia": "2026-10-21T23:00:01+00:00",
     "t:fallinto25newgamesongeforcenowthisoctober": "2026-10-01T23:00:01+00:00",
     "t:fromchipstoskillsnvidiaandkoreaexpandsovereignaicollaboration": "2026-11-09T23:00:01+00:00",
+    "t:fromfactoryfloorstofarmfieldsrobotstakeontheheavyliftingwithnvidiatechnologies": "2026-12-01T23:00:01+00:00",
     "t:fromscantotreatmentplanaihelpsclosebreastcancersdeadliestgaps": "2026-10-05T23:00:01+00:00",
     "t:germanywantstoleadtheworldinindustrialaihownvidiawillhelp": "2026-10-19T23:00:01+00:00",
     "t:googlecloudandnvidiaannouncegeneralavailabilityofnvidiaverarubininfrastructure": "2026-10-21T23:00:01+00:00",
@@ -7451,8 +7478,11 @@
     "t:merrymakingplaybuildandcreatewithnvidiatechnologiesthisholidayseason": "2026-11-23T23:00:01+00:00",
     "t:moreperformancefromeverybytehowfullstackcodesignsolvesaismemorychallenge": "2026-11-05T23:00:01+00:00",
     "t:nvidiaadvancesagenticsecurityformediafromeuropeanpublicservicebroadcastingtoglobalcontentproduction": "2026-10-19T23:00:01+00:00",
+    "t:nvidiaadvanceswirelessnetworksasplatformsforphysicalai": "2026-12-01T23:00:01+00:00",
     "t:nvidiaagenttoolkitexpandsgroundingenterpriseagentsincompanydata": "2026-10-21T23:00:01+00:00",
+    "t:nvidiaandawsbringverarubintogeneralavailabilityonamazonec2advancingagenticandphysicalai": "2026-12-01T23:00:01+00:00",
     "t:nvidiaandmicrosoftexpandacceleratedcomputingfromazuretowindowspcs": "2026-11-19T23:00:01+00:00",
+    "t:nvidiaannouncesmodelriskbenchtohelpidentifyandmitigatesafetyrisks": "2026-12-01T23:00:01+00:00",
     "t:nvidiaannouncesnewinvestmentsinfrancesstartups": "2026-10-13T23:00:01+00:00",
     "t:nvidiaannouncesnewinvestmentsintheukstartupecosystem": "2026-10-14T23:00:01+00:00",
     "t:nvidiaannouncesnewplannedinvestmentsinkoreanstartupsatthemsitnvidiaaistartuppartnershipforum": "2026-11-09T23:00:01+00:00",
@@ -7466,17 +7496,22 @@
     "t:nvidiadgxsparkdeveloperkitturnsadeskintoasupercomputinglab": "2026-11-17T23:00:01+00:00",
     "t:nvidiadynamorecipesbringkoreasleadingopenmodelstoproduction": "2026-11-09T23:00:01+00:00",
     "t:nvidiaexpandsadvancedtechnologyaccessforeuropesscientificcommunitythroughopenlearningresourcescollaborationsandcompute": "2026-10-15T23:00:01+00:00",
+    "t:nvidiaexpandsitsgenesismissionworkwithnewfusiontechnologytoadvancediscoveryofnewenergysources": "2026-12-01T23:00:01+00:00",
     "t:nvidiaexpandsopensourcecommitmentwithopenshelldonationandnewaiinfrastructure": "2026-11-10T23:00:01+00:00",
     "t:nvidiaexpandsslurmtobringquantumcomputingintosupercomputing": "2026-11-16T23:00:01+00:00",
+    "t:nvidiageonemohelpsdevelopersbuildagentstospeedgeospatialintelligencefromearthtoorbit": "2026-12-01T23:00:01+00:00",
+    "t:nvidialocalaisystemsgiveamericaprivatesecureaccesstoopensourcemodelsagentsandoperatingsystemsrunningondevice": "2026-12-01T23:00:01+00:00",
     "t:nvidiamicrosoftkickoffanewbeginningforwindowspcswithrtxsparkandaiagents": "2026-10-07T23:00:01+00:00",
     "t:nvidiaopenmodelsadvanceeuropessovereignintelligenceacrossindustries": "2026-10-21T23:00:01+00:00",
     "t:nvidiaopenmodelspoweranewwaveofeuropeanpublicsectorprojects": "2026-10-22T23:00:01+00:00",
     "t:nvidiartxsparkcompactdesktopsoutnow": "2026-11-18T23:00:01+00:00",
+    "t:nvidiastrengthensusquantumleadershipwithgroq3lpxbreakthroughinquantumerrorcorrection": "2026-12-01T23:00:01+00:00",
     "t:nvidiasweepsmlperftrainingandendpointsasverarubindebutswithleadingperformance": "2026-11-16T23:00:01+00:00",
     "t:nvidiatransformseuropeanretailfromdigitaldiscoverytophysicaloperations": "2026-10-22T23:00:01+00:00",
     "t:nvidiaunveilsminervatobringendtoendobservabilityforaifactories": "2026-10-22T23:00:01+00:00",
     "t:ocpglobalsummitamidecosystemadoptionnvidiaopensverarubinarchitecturetohelpscaleaifactoriesworldwide": "2026-10-12T23:00:01+00:00",
     "t:openfromdatacentertodesktopnvidiaexpandsnemotronfamilywithhighestefficiencysupervlandboltmodels": "2026-10-15T23:00:01+00:00",
+    "t:patientsmoveclosertobettertreatmentsasnvidiaandhealthcareleadersspeedresearch": "2026-12-01T23:00:01+00:00",
     "t:pioneersacrosseuropedeploynvidiaearth2openmodelstopowerrealworldweatherandclimateprediction": "2026-10-22T23:00:01+00:00",
     "t:practicemakespreciseatcorlnvidiaandpartnersrevealhowrobotsrehearsedelicateworkinsimulation": "2026-11-09T23:00:01+00:00",
     "t:productivedurablefungiblehownvidiaaifactoriesmaximizereturnoninvestment": "2026-10-01T23:00:01+00:00",
@@ -7608,6 +7643,7 @@
     "https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4": "2026-10-27T23:00:01+00:00",
     "https://developer.nvidia.com/blog/modelexpress-distributing-model-artifacts-at-the-speed-of-light": "2026-09-30T17:33:00+00:00",
+    "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": "2026-12-01T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-avo-reaches-100-on-arc-agi-3-demonstrating-a-frontier-level-general-purpose-architecture-for-long-horizon-autonomous-agents": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/nvidia-bluefield-4-powers-new-scale-in-network-infrastructure-for-agentic-ai-factories": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support": "2026-11-04T23:00:01+00:00",
@@ -7623,6 +7659,7 @@
     "https://developer.nvidia.com/blog/nvidia-pair-virtual-inference-router-expands-available-compute-on-your-local-network": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games": "2026-10-27T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform": "2026-10-13T23:00:01+00:00",
+    "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": "2026-12-01T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": "2026-11-16T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0": "2026-11-16T23:00:01+00:00",
@@ -7635,6 +7672,7 @@
     "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core": "2026-11-24T23:00:01+00:00",
     "https://developer.nvidia.com/blog/qa-how-capcom-brought-path-tracing-to-re-engine-across-pragmata-and-resident-evil-requiem": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5": "2026-11-24T23:00:01+00:00",
+    "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx": "2026-12-01T23:00:01+00:00",
     "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo": "2026-11-19T23:00:01+00:00",
     "https://developer.nvidia.com/blog/replayssm-rethinking-state-storage-for-faster-hybrid-model-decoding": "2026-10-12T23:00:01+00:00",
     "https://developer.nvidia.com/blog/restore-llm-inference-capacity-in-seconds-with-shadow-engine-recovery-in-nvidia-dynamo": "2026-09-30T17:33:00+00:00",
@@ -7653,6 +7691,7 @@
     "https://developer.nvidia.com/blog/scale-av-perception-across-vehicle-platforms-with-nvidia-omniverse-nurec": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/scale-bitwise-deterministic-pretraining-with-nvidia-megatron-core": "2026-10-08T23:00:01+00:00",
     "https://developer.nvidia.com/blog/scaling-agentic-ai-factories-through-extreme-co-design-with-nvidia-bluefield": "2026-09-30T17:33:00+00:00",
+    "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": "2026-12-01T23:00:01+00:00",
     "https://developer.nvidia.com/blog/scaling-decision-optimization-to-100-million-variables-and-beyond-with-mpdlp-in-nvidia-cuopt": "2026-10-07T23:00:01+00:00",
     "https://developer.nvidia.com/blog/scaling-federated-learning-across-docker-kubernetes-and-slurm-with-nvidia-flare": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-1": "2026-10-23T23:00:01+00:00",
@@ -7737,10 +7776,12 @@
     "t:managekubernetesclustersforgpuinfrastructurewithnvidiakubernetesengine": "2026-11-10T23:00:01+00:00",
     "t:manageliquidcooledaifactorieswithnvidiamissioncontrol": "2026-11-26T23:00:01+00:00",
     "t:memoryenforcedgpusharinginkuberneteswithnvidiacuda134": "2026-10-27T23:00:01+00:00",
+    "t:nvidiaaerialsenseunlockinghighfidelitysensingincellularnetworks": "2026-12-01T23:00:01+00:00",
     "t:nvidiacuda135bringsnvidiaverarubingasupport": "2026-11-04T23:00:01+00:00",
     "t:nvidianemotron35supervlpowersspecializedagentswithmultimodalreasoning": "2026-10-15T23:00:01+00:00",
     "t:nvidiartxsparkpowersneuralrenderingandaicharactersingames": "2026-10-27T23:00:01+00:00",
     "t:nvidiarunaiisnowopensourceaspartofnvidiadsxaifactoryplatform": "2026-10-13T23:00:01+00:00",
+    "t:nvidiaspacecomputingplatformexpandscomputinginorbitandacceleratesgeospatialagents": "2026-12-01T23:00:01+00:00",
     "t:nvidiaverarubinnvl72achievesupto2xblackwellultraperformanceinmlperftrainingv61": "2026-11-16T23:00:01+00:00",
     "t:nvidiaverarubinnvl72leadsagenticinferenceperformanceonmlperfendpointsv10": "2026-11-16T23:00:01+00:00",
     "t:optimizingagentreliabilityandtoolcallingefficiencyforchipdesignusingnvidianemogym": "2026-10-14T23:00:01+00:00",
@@ -7748,6 +7789,7 @@
     "t:posttrainnvidianemotron35supervlforspecializedcomputeruseagents": "2026-11-30T23:00:01+00:00",
     "t:preparemarketdataforforecastingwithnvidiamegatroncore": "2026-11-24T23:00:01+00:00",
     "t:qahoweverstonebringswherewindsmeettolifewithnvidiadlss5": "2026-11-24T23:00:01+00:00",
+    "t:reducedecisionmodellatencyforagentsecuritywithnvidiagroq3lpx": "2026-12-01T23:00:01+00:00",
     "t:reducingrolloutbottlenecksinreinforcementlearningwithnvidiadynamo": "2026-11-19T23:00:01+00:00",
     "t:replayssmrethinkingstatestorageforfasterhybridmodeldecoding": "2026-10-12T23:00:01+00:00",
     "t:runaimodelsforedgeapplicationdevelopmentwithjustafewcommands": "2026-10-30T23:00:01+00:00",
@@ -7757,6 +7799,7 @@
     "t:runningfrontierclassaimodelsacross8nvidiadgxsparknodes": "2026-10-22T23:00:01+00:00",
     "t:scaleagenticcodingworkflowswithmetasmusesparkopenonnvidiagb300nvl72": "2026-10-15T23:00:01+00:00",
     "t:scalebitwisedeterministicpretrainingwithnvidiamegatroncore": "2026-10-08T23:00:01+00:00",
+    "t:scalingdataprocessingforagenticworkloadswithnvidiareferencearchitecture": "2026-12-01T23:00:01+00:00",
     "t:scalingdecisionoptimizationto100millionvariablesandbeyondwithmpdlpinnvidiacuopt": "2026-10-07T23:00:01+00:00",
     "t:scalingnvidiatensorrtperformanceoptimizationbeyondasinglebuildroutewiththeglobalperformancetunerpart1": "2026-10-23T23:00:01+00:00",
     "t:scalingnvidiatensorrtperformanceoptimizationbeyondasinglebuildroutewiththeglobalperformancetunerpart2": "2026-10-23T23:00:01+00:00",
@@ -7861,10 +7904,12 @@
     "https://www.youtube.com/shorts/wgd9C8JYZEM": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/shorts/xkSVuGruhgE": "2026-11-19T23:00:01+00:00",
     "https://www.youtube.com/shorts/ygMpRRrk6Q8": "2026-10-12T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=25I8ht0uqmg": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=4O1Gl4_xk3w": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=4XZzjY4X13A": "2026-10-06T23:00:01+00:00",
     "https://www.youtube.com/watch?v=4idQxzAyPDo": "2026-10-21T23:00:01+00:00",
     "https://www.youtube.com/watch?v=784YQBiZArk": "2026-11-07T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=9gyWzBiJyHA": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=E3Hy-WRJbXE": "2026-11-16T23:00:01+00:00",
     "https://www.youtube.com/watch?v=IqhDPbRrsh4": "2026-10-21T23:00:01+00:00",
     "https://www.youtube.com/watch?v=JXEMFLQwi4A": "2026-10-30T23:00:01+00:00",
@@ -7873,6 +7918,7 @@
     "https://www.youtube.com/watch?v=LRSJXRsKmLQ": "2026-10-30T23:00:01+00:00",
     "https://www.youtube.com/watch?v=N5YLi8Ar3Wg": "2026-11-10T23:00:01+00:00",
     "https://www.youtube.com/watch?v=N5YwZjN4_oI": "2026-11-19T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=PGrboy9AscU": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=PrA_ayyy22E": "2026-10-20T23:00:01+00:00",
     "https://www.youtube.com/watch?v=PvFjbPYEOZI": "2026-10-20T23:00:01+00:00",
     "https://www.youtube.com/watch?v=QqeKRvAkIc8": "2026-10-30T23:00:01+00:00",
@@ -7885,8 +7931,12 @@
     "https://www.youtube.com/watch?v=W3fUEVcaXwg": "2026-10-23T23:00:01+00:00",
     "https://www.youtube.com/watch?v=XWYMvOFMacA": "2026-10-27T23:00:01+00:00",
     "https://www.youtube.com/watch?v=Y39uub4n0LA": "2026-10-21T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=YBcc-ozb5y4": "2026-12-01T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=_2VmshgnBWQ": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=_tsiWjmWEZ8": "2026-10-16T23:00:01+00:00",
     "https://www.youtube.com/watch?v=aAbtjH0-oQQ": "2026-11-24T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=aW-ehZLLXQY": "2026-12-01T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=c_D02NbFzhk": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=c_igmkuu0sI": "2026-10-23T23:00:01+00:00",
     "https://www.youtube.com/watch?v=cr61seCie_c": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=dmbT2IHpOKU": "2026-10-27T23:00:01+00:00",
@@ -7909,6 +7959,7 @@
     "https://www.youtube.com/watch?v=v2I4vqz87fk": "2026-11-16T23:00:01+00:00",
     "https://www.youtube.com/watch?v=vJvFta7e76E": "2026-10-15T23:00:01+00:00",
     "https://www.youtube.com/watch?v=vmAIpEHrCok": "2026-09-30T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=wuFZicS5nRs": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=xAgq8ByWK0M": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=xaHdyqGtG1M": "2026-10-21T23:00:01+00:00",
     "https://www.youtube.com/watch?v=y9AALMeAeGI": "2026-11-18T23:00:01+00:00",
@@ -8923,6 +8974,7 @@
     "https://openai.com/index/openai-appoints-denise-dresser": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/openai-appoints-retired-us-army-general": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/openai-available-at-fedramp-moderate": "2026-09-30T17:33:00+00:00",
+    "https://openai.com/index/openai-aws-reinvent-2026": "2026-12-01T23:00:01+00:00",
     "https://openai.com/index/openai-baselines-acktr-a2c": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/openai-baselines-dqn": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/openai-baselines-ppo": "2026-09-30T17:33:00+00:00",
@@ -9483,6 +9535,7 @@
     "t:newinchatgptforbusinessapril2025": "2026-11-10T23:00:01+00:00",
     "t:newinchatgptforbusinessmarch2025": "2026-11-10T23:00:01+00:00",
     "t:openaiacquiresorchestrabio": "2026-10-20T23:00:01+00:00",
+    "t:openaiandawsexpandpartnershipatreinvent": "2026-12-01T23:00:01+00:00",
     "t:openaiandciscointroduceshirudo": "2026-11-23T23:00:01+00:00",
     "t:openaiandpolandsnaskpartnertoadvanceaisafetyandsecurity": "2026-10-23T23:00:01+00:00",
     "t:openaiandservicenowexpandpartnershipacrossenterpriseworkflows": "2026-10-28T23:00:01+00:00",
@@ -9633,6 +9686,7 @@
     "https://www.skild.ai/blogs/learning-by-watching": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/omni-bodied": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/one-policy-all-scenarios": "2026-09-30T17:33:00+00:00",
+    "https://www.skild.ai/blogs/openshell": "2026-12-01T23:00:01+00:00",
     "https://www.skild.ai/blogs/physical-self-play": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/reindustrial-revolution": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/s1": "2026-09-30T17:33:00+00:00",
@@ -9640,6 +9694,7 @@
     "https://www.skild.ai/blogs/skild-crosses-100m-arr": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/skild-zebra": "2026-09-30T17:33:00+00:00",
     "https://www.skild.ai/blogs/steel": "2026-11-09T23:00:01+00:00",
+    "t:makingagenticroboticssaferwithopenshell": "2026-12-01T23:00:01+00:00",
     "t:steelscalingsimulationacrossrobotstasksandworlds": "2026-11-09T23:00:01+00:00"
    }
   },
@@ -9663,6 +9718,7 @@
     "https://www.youtube.com/shorts/bZjsD89p5mo": "2026-10-07T23:00:01+00:00",
     "https://www.youtube.com/shorts/bpPJbRjIpxg": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/shorts/isfJqgyGRFE": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/shorts/jewqCAjWsPY": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/shorts/qFpRyEg2y5k": "2026-10-22T23:00:01+00:00",
     "https://www.youtube.com/shorts/ri8_DNt5HY0": "2026-11-12T23:00:01+00:00",
     "https://www.youtube.com/shorts/sh7XqNoeUAw": "2026-09-30T17:33:00+00:00",
@@ -9683,6 +9739,7 @@
     "https://www.youtube.com/watch?v=eNBqkc7V1nU": "2026-11-22T23:00:01+00:00",
     "https://www.youtube.com/watch?v=fdFyXTdJPLA": "2026-10-24T23:00:01+00:00",
     "https://www.youtube.com/watch?v=grdt05okn3Q": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/watch?v=kIxBhbFx-d8": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=qt5p-_tE8d0": "2026-10-16T23:00:01+00:00",
     "https://www.youtube.com/watch?v=r5vsHHPVhJg": "2026-10-16T23:00:01+00:00",
     "https://www.youtube.com/watch?v=spOp_5_C5SQ": "2026-11-20T23:00:01+00:00",
@@ -9818,6 +9875,7 @@
     "gnews:tripretrainedlargebehaviormodelsacceleraterobotlearning": "2026-10-01T05:50:24+00:00",
     "gnews:trireceivesthreeawardsaticra2020": "2026-10-21T23:00:01+00:00",
     "gnews:trireleasesvideoshowingfirstdemonstrationofguardianandchauffeurautonomousvehicleplatform": "2026-10-01T05:50:24+00:00",
+    "gnews:trirenewssupportofopensourceroboticswithanother1mdonationtoosrf": "2026-12-01T23:00:01+00:00",
     "gnews:trisdrryaneusticeisfeaturedpanelistatautomobilid": "2026-10-26T23:00:01+00:00",
     "gnews:trisguyrosmancontributestomitresearchonautonomouscarnavigation": "2026-10-01T05:50:24+00:00",
     "gnews:trisponsorsmitresearchintohumanresponsetimetoroadhazards": "2026-10-01T05:50:24+00:00",
@@ -9941,6 +9999,7 @@
     "t:tripretrainedlargebehaviormodelsacceleraterobotlearning": "2026-10-01T05:50:24+00:00",
     "t:trireceivesthreeawardsaticra2020": "2026-10-21T23:00:01+00:00",
     "t:trireleasesvideoshowingfirstdemonstrationofguardianandchauffeurautonomousvehicleplatform": "2026-10-01T05:50:24+00:00",
+    "t:trirenewssupportofopensourceroboticswithanother1mdonationtoosrf": "2026-12-01T23:00:01+00:00",
     "t:trisdrryaneusticeisfeaturedpanelistatautomobilid": "2026-10-26T23:00:01+00:00",
     "t:trisguyrosmancontributestomitresearchonautonomouscarnavigation": "2026-10-01T05:50:24+00:00",
     "t:trisponsorsmitresearchintohumanresponsetimetoroadhazards": "2026-10-01T05:50:24+00:00",
