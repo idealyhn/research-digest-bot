@@ -18,25 +18,21 @@
      16,
      0
     ],
-    "arxiv-robotics": [
-     400,
-     400
-    ],
     "bostondynamics-blog": [
      12,
-     1
+     0
     ],
     "bostondynamics-youtube": [
      15,
-     1
+     0
     ],
     "deepmind-blog": [
      100,
-     1
+     0
     ],
     "deepmind-youtube": [
      15,
-     0
+     1
     ],
     "figure-news": [
      21,
@@ -48,23 +44,23 @@
     ],
     "gh-deepmind": [
      64,
-     0
+     1
     ],
     "gh-isaac-sim": [
      12,
      0
     ],
     "gh-meta": [
-     70,
-     1
+     71,
+     5
     ],
     "gh-nvidia": [
      76,
      2
     ],
     "gh-nvlabs": [
-     66,
-     3
+     64,
+     2
     ],
     "gh-physical-intelligence": [
      6,
@@ -92,27 +88,27 @@
     ],
     "google-research-blog": [
      100,
-     0
+     1
     ],
     "hf-lerobot": [
      40,
-     1
+     0
     ],
     "hf-nvidia": [
      80,
-     3
+     4
     ],
     "meta-ai-blog": [
-     100,
+     59,
      0
     ],
     "nvidia-blog": [
      18,
-     5
+     2
     ],
     "nvidia-developer-blog": [
      100,
-     2
+     3
     ],
     "nvidia-gear": [
      2,
@@ -124,11 +120,11 @@
     ],
     "nvidia-youtube": [
      15,
-     1
+     0
     ],
     "openai-news": [
-     1437,
-     3
+     1444,
+     7
     ],
     "pi-blog": [
      30,
@@ -140,27 +136,29 @@
     ],
     "tesla-optimus-youtube": [
      15,
-     0
+     1
     ],
     "tri-news": [
      100,
-     1
+     0
     ],
     "unitree-youtube": [
      15,
      0
     ]
    },
-   "errors": {},
-   "items_posted": 23,
-   "run": "2026-12-02T22:44:24+00:00",
+   "errors": {
+    "arxiv-robotics": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.RO+OR+%28%28cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.AI%29+AND+%28abs%3Arobot+OR+abs%3Arobots+OR+abs%3Arobotic+OR+abs%3Ahumanoid+OR+abs%3Aembodied%29%29&sortBy=submittedDate&sortOrde"
+   },
+   "items_posted": 18,
+   "run": "2026-12-03T22:43:44+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-02T22:44:24.164521+00:00"
+  "last_run": "2026-12-03T22:43:44.615765+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -245,6 +243,8 @@
   },
   "arxiv-robotics": {
    "bootstrapped": "2026-09-30T22:46:03+00:00",
+   "fail_streak": 1,
+   "failing_since": "2026-12-03T22:44:54+00:00",
    "seen": {
     "arxiv:2609.32236": "2026-09-30T22:46:03+00:00",
     "arxiv:2609.32239": "2026-09-30T22:46:03+00:00",
@@ -6017,6 +6017,7 @@
     "https://www.youtube.com/watch?v=OMJP67YRNXc": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=O_EWbnkjXdk": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=U0aToL5C-bQ": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/watch?v=XIuZWuY_MB0": "2026-12-03T23:00:01+00:00",
     "https://www.youtube.com/watch?v=_6jZlnRsXXQ": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=fo9WirRIaVs": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=ftkic7Tdpcg": "2026-10-15T23:00:01+00:00",
@@ -6161,6 +6162,7 @@
     "gh:google-deepmind/neural_testbed": "2026-09-30T17:33:00+00:00",
     "gh:google-deepmind/onetwo": "2026-11-20T23:00:01+00:00",
     "gh:google-deepmind/open_spiel": "2026-10-20T23:00:01+00:00",
+    "gh:google-deepmind/open_x_embodiment": "2026-12-03T23:00:01+00:00",
     "gh:google-deepmind/optax": "2026-09-30T17:33:00+00:00",
     "gh:google-deepmind/orbit_sfm": "2026-09-30T17:33:00+00:00",
     "gh:google-deepmind/origami-design": "2026-11-16T23:00:01+00:00",
@@ -6231,6 +6233,7 @@
     "gh:facebookresearch/adepts": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/ads_model_kernel_library": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/aepsych": "2026-11-18T23:00:01+00:00",
+    "gh:facebookresearch/agent-write-then-execute": "2026-12-03T23:00:01+00:00",
     "gh:facebookresearch/agentbox": "2026-11-25T23:00:01+00:00",
     "gh:facebookresearch/ai4animationpy": "2026-10-24T23:00:01+00:00",
     "gh:facebookresearch/airs-bench": "2026-10-10T23:00:01+00:00",
@@ -6250,6 +6253,7 @@
     "gh:facebookresearch/bouquet": "2026-11-26T23:00:01+00:00",
     "gh:facebookresearch/boxer": "2026-11-17T23:00:01+00:00",
     "gh:facebookresearch/brain2qwerty": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/cdeets": "2026-12-03T23:00:01+00:00",
     "gh:facebookresearch/content-seal": "2026-11-05T23:00:01+00:00",
     "gh:facebookresearch/context-language-models": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/cumbiostats": "2026-11-27T23:00:01+00:00",
@@ -6273,6 +6277,8 @@
     "gh:facebookresearch/fairchem": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/fairseq2": "2026-10-21T23:00:01+00:00",
     "gh:facebookresearch/faiss": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/fbcddisgraph": "2026-12-03T23:00:01+00:00",
+    "gh:facebookresearch/fbcdgraph": "2026-12-03T23:00:01+00:00",
     "gh:facebookresearch/flow-world-models": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/forespark": "2026-11-12T23:00:01+00:00",
     "gh:facebookresearch/free-range-gaussians": "2026-11-13T23:00:01+00:00",
@@ -6296,6 +6302,7 @@
     "gh:facebookresearch/logact": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/logbook": "2026-10-05T23:00:01+00:00",
     "gh:facebookresearch/luxremix-dataset": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/mcp-tool-authorization": "2026-12-03T23:00:01+00:00",
     "gh:facebookresearch/memlife": "2026-11-04T23:00:01+00:00",
     "gh:facebookresearch/memo-pro-agent": "2026-10-21T23:00:01+00:00",
     "gh:facebookresearch/memorymosaics": "2026-10-16T23:00:01+00:00",
@@ -6435,6 +6442,7 @@
     "gh:nvidia/context-aware-rag": "2026-10-01T05:51:05+00:00",
     "gh:nvidia/cosmos": "2026-10-06T23:00:01+00:00",
     "gh:nvidia/cosmos-framework": "2026-10-10T23:00:01+00:00",
+    "gh:nvidia/cu_hpc_hmmer": "2026-12-03T23:00:01+00:00",
     "gh:nvidia/cucascade": "2026-10-02T23:00:01+00:00",
     "gh:nvidia/cucollections": "2026-10-10T23:00:01+00:00",
     "gh:nvidia/cuda-python": "2026-09-30T17:33:00+00:00",
@@ -6487,6 +6495,7 @@
     "gh:nvidia/earth2studio": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/edk2": "2026-10-03T23:30:47+00:00",
     "gh:nvidia/edk2-edkrepo-manifest": "2026-10-15T23:00:01+00:00",
+    "gh:nvidia/edk2-nvidia": "2026-12-03T23:00:01+00:00",
     "gh:nvidia/edk2-platforms": "2026-10-03T23:30:47+00:00",
     "gh:nvidia/edk2-redfish-client": "2026-11-21T23:00:01+00:00",
     "gh:nvidia/egl-wayland2": "2026-10-20T23:00:01+00:00",
@@ -6708,6 +6717,7 @@
     "gh:nvlabs/alpamayo1.5": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/alpamayo2": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/alpamayo2-edge": "2026-11-10T23:00:01+00:00",
+    "gh:nvlabs/alpamayo2-edge-robotics": "2026-12-03T23:00:01+00:00",
     "gh:nvlabs/alpasim": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/anyflow": "2026-12-02T23:00:01+00:00",
     "gh:nvlabs/aspire": "2026-09-30T17:33:00+00:00",
@@ -6769,6 +6779,7 @@
     "gh:nvlabs/protomotions": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/qerl": "2026-11-16T23:00:01+00:00",
     "gh:nvlabs/radio": "2026-10-02T23:00:01+00:00",
+    "gh:nvlabs/reinforce-zero": "2026-12-03T23:00:01+00:00",
     "gh:nvlabs/rl-for-real": "2026-11-23T23:00:01+00:00",
     "gh:nvlabs/robolab": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/robovolo": "2026-09-30T17:33:00+00:00",
@@ -7016,6 +7027,7 @@
     "https://research.google/blog/improving-the-academic-workflow-introducing-two-ai-agents-for-better-figures-and-peer-review": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/introducing-gist-the-next-stage-in-smart-sampling": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/introducing-groundsource-turning-news-reports-into-data-with-gemini": "2026-09-30T17:33:00+00:00",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": "2026-12-03T23:00:01+00:00",
     "https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/its-all-about-the-angle-your-photos-re-composed": "2026-09-30T17:33:00+00:00",
@@ -7087,6 +7099,7 @@
     "t:exploringtheworldslanguageswithlanguageexplorer": "2026-11-09T23:00:01+00:00",
     "t:groundingaiagentsinbiologicalrealitybuildingblocksforautonomouswetlabs": "2026-10-16T23:00:01+00:00",
     "t:howgoogleduplexevolvedtoalsocallbusinessesforyouingemini": "2026-11-21T23:00:01+00:00",
+    "t:introducingmedgemma2ourmostcapableopenmodelforhealthaidevelopers": "2026-12-03T23:00:01+00:00",
     "t:openandemergentproblemsinagenticprivacyandsecurityacontextualangle": "2026-10-05T23:00:01+00:00",
     "t:puttingearthaitoworkgeospatialagentsforourplanetsbiggestchallenges": "2026-10-14T23:00:01+00:00",
     "t:research202610wayswereamplifyinghumaningenuity": "2026-10-14T23:00:01+00:00",
@@ -7254,6 +7267,7 @@
     "hf:datasets:nvidia/synthetic-charts-v1": "2026-11-26T23:00:01+00:00",
     "hf:datasets:nvidia/synthetic-tables-v1": "2026-11-26T23:00:01+00:00",
     "hf:datasets:nvidia/usdcraft-10k": "2026-11-04T23:00:01+00:00",
+    "hf:datasets:nvidia/usdcraft-daily-10k": "2026-12-03T23:00:01+00:00",
     "hf:datasets:nvidia/vesper": "2026-11-07T23:00:01+00:00",
     "hf:datasets:nvidia/video-to-data-object-assets": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/video-to-data-robot-dexterity-task-library-and-dataset": "2026-09-30T17:33:00+00:00",
@@ -7266,6 +7280,7 @@
     "hf:models:nvidia/agile_one_s_place_ssd_n17_24050": "2026-10-09T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_place_ssd_n2_1260": "2026-10-10T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_walk_n2_1680": "2026-10-09T23:00:01+00:00",
+    "hf:models:nvidia/alpamayo2-edge-robotics": "2026-12-03T23:00:01+00:00",
     "hf:models:nvidia/ardy-soma-rp-30fps-kimodorep-horizon60": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/asenavln-4b": "2026-12-02T23:00:01+00:00",
     "hf:models:nvidia/bioreason-pro-2-9b-rl": "2026-11-24T23:00:01+00:00",
@@ -7327,6 +7342,8 @@
     "hf:models:nvidia/metatron-v1": "2026-10-28T23:00:01+00:00",
     "hf:models:nvidia/metrictrail": "2026-11-05T23:00:01+00:00",
     "hf:models:nvidia/mimo-v2.6-flash-rl-nvfp4": "2026-11-24T23:00:01+00:00",
+    "hf:models:nvidia/minimax-h3-fp8": "2026-12-03T23:00:01+00:00",
+    "hf:models:nvidia/minimax-h3-nvfp4": "2026-12-03T23:00:01+00:00",
     "hf:models:nvidia/motionbricks": "2026-10-26T23:00:01+00:00",
     "hf:models:nvidia/muse-glimmer-30b-nvfp4": "2026-09-30T17:33:00+00:00",
     "hf:models:nvidia/muse-spark-open-816b-a42b-dflash2": "2026-10-16T23:00:01+00:00",
@@ -7803,6 +7820,8 @@
     "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure": "2026-10-21T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast": "2026-10-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote": "2026-10-21T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": "2026-12-03T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": "2026-12-03T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": "2026-12-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": "2026-12-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": "2026-12-02T23:00:01+00:00",
@@ -7929,6 +7948,8 @@
     "t:nvidiasjustinboitanobuildingthetechnologyfoundationforsafesecureagents": "2026-12-02T23:00:01+00:00",
     "t:nvidiaskaribriskiopenmodelsaredrivingafundamentalshiftindevelopingandbuildingsoftware": "2026-12-02T23:00:01+00:00",
     "t:nvidiasrevlebaredianamericasfactorycomebackpairshumanswithmachines": "2026-12-02T23:00:01+00:00",
+    "t:nvidiasrorykelleherinhealthcareaiagentsheadtothebedsideandthebench": "2026-12-03T23:00:01+00:00",
+    "t:nvidiassamstanwycksuperintelligencesimulationanderrorcorrectionbreakthroughsacceleratethequantumtimeline": "2026-12-03T23:00:01+00:00",
     "t:nvidiastrengthensusquantumleadershipwithgroq3lpxbreakthroughinquantumerrorcorrection": "2026-12-01T23:00:01+00:00",
     "t:nvidiasweepsmlperftrainingandendpointsasverarubindebutswithleadingperformance": "2026-11-16T23:00:01+00:00",
     "t:nvidiatransformseuropeanretailfromdigitaldiscoverytophysicaloperations": "2026-10-22T23:00:01+00:00",
@@ -7990,6 +8011,7 @@
     "https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference": "2026-11-17T23:00:01+00:00",
     "https://developer.nvidia.com/blog/code-test-and-deploy-on-one-machine-with-nvidia-rtx-spark": "2026-10-16T23:00:01+00:00",
+    "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": "2026-12-03T23:00:01+00:00",
     "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os": "2026-11-05T23:00:01+00:00",
     "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule": "2026-11-23T23:00:01+00:00",
     "https://developer.nvidia.com/blog/control-how-your-gpu-shares-work-with-green-contexts": "2026-10-06T23:00:01+00:00",
@@ -8007,6 +8029,7 @@
     "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": "2026-11-03T23:00:01+00:00",
     "https://developer.nvidia.com/blog/doca-gpunetio-gda-ki-unified-gpu-networking": "2026-10-06T23:00:01+00:00",
     "https://developer.nvidia.com/blog/efficient-moe-training-for-biological-foundation-models": "2026-09-30T17:33:00+00:00",
+    "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": "2026-12-03T23:00:01+00:00",
     "https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": "2026-11-19T23:00:01+00:00",
     "https://developer.nvidia.com/blog/evaluating-ai-agent-skill-performance-with-nvidia-skillevaluator": "2026-09-30T17:33:00+00:00",
@@ -8050,6 +8073,7 @@
     "https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-navigation-policy-with-ai-agents": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/how-to-use-ai-agents-to-prepare-3d-scenes-for-simulation": "2026-09-30T17:33:00+00:00",
+    "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": "2026-12-03T23:00:01+00:00",
     "https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime": "2026-10-21T23:00:01+00:00",
     "https://developer.nvidia.com/blog/inside-nvidia-vera-cpu-olympus-cores-built-for-maximum-single-threaded-performance-in-agentic-ai": "2026-09-30T17:33:00+00:00",
@@ -8172,12 +8196,14 @@
     "t:buildworldmodelsforinteractivesimulationwithnvidiacosmos": "2026-11-02T23:00:01+00:00",
     "t:codesigningsparseattentionforefficientlongcontextinference": "2026-11-17T23:00:01+00:00",
     "t:codetestanddeployononemachinewithnvidiartxspark": "2026-10-16T23:00:01+00:00",
+    "t:combinetilecodeandsimtlibrarycallsinonekernelwithnvidiacudatile": "2026-12-03T23:00:01+00:00",
     "t:configurecertifyandoperatekubernetesgpuclusterswithnvidiadsxos": "2026-11-05T23:00:01+00:00",
     "t:connectingenergyusetoscientificoutputwithscienceperjoule": "2026-11-23T23:00:01+00:00",
     "t:controlhowyourgpusharesworkwithgreencontexts": "2026-10-06T23:00:01+00:00",
     "t:designproteinswithrfd4proteinausingrewardguidedinferencetimesearch": "2026-10-21T23:00:01+00:00",
     "t:developinganaifactorydigitaltwinwithanagentassistedworkflow": "2026-10-21T23:00:01+00:00",
     "t:diagnosedistributedaiworkloadfailureswithnvidiaattribution": "2026-11-03T23:00:01+00:00",
+    "t:enablereasoningbasedroboticnavigationwithnvidiaalpamayo": "2026-12-03T23:00:01+00:00",
     "t:enablingrealtimeaiforscientificinstrumentswithgpunativedataacquisition": "2026-11-19T23:00:01+00:00",
     "t:fasterscientificimageanalysiswithnvidiacuphoton": "2026-10-07T23:00:01+00:00",
     "t:fasterscientificsimulationswithnewfp64algorithmsinnvidiacublas": "2026-11-13T23:00:01+00:00",
@@ -8196,6 +8222,7 @@
     "t:howtoreaddataintogpumemoryinpythonwithnvidiagpudirectstorage": "2026-10-22T23:00:01+00:00",
     "t:howtorewriteapachesparkudfsforgpuaccelerationwithaiagents": "2026-10-13T23:00:01+00:00",
     "t:howtorunnvidiacosmos3onlocalaidevicesusinghuggingfacediffusers": "2026-11-24T23:00:01+00:00",
+    "t:howtovalidateanaifactorysoftwarestackaheadofhardwaredelivery": "2026-12-03T23:00:01+00:00",
     "t:insidenvidiasentrysecureaiagentsatruntime": "2026-10-21T23:00:01+00:00",
     "t:integratingqpusintosupercomputingcentersusingslurmhresplugins": "2026-11-17T23:00:01+00:00",
     "t:keepdistributedtrainingrunningwithautomatedworkloadrecovery": "2026-11-03T23:00:01+00:00",
@@ -8438,13 +8465,18 @@
     "https://openai.com/business/customer-stories/ada": "2026-11-10T23:00:01+00:00",
     "https://openai.com/business/customer-stories/blue-j": "2026-11-10T23:00:01+00:00",
     "https://openai.com/business/customer-stories/clay-plugins-openai": "2026-11-25T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/godaddy": "2026-12-03T23:00:01+00:00",
     "https://openai.com/business/customer-stories/gondola": "2026-11-13T23:00:01+00:00",
     "https://openai.com/business/customer-stories/hebbia": "2026-11-20T23:00:01+00:00",
     "https://openai.com/business/customer-stories/holiday-extras-dots": "2026-11-16T23:00:01+00:00",
     "https://openai.com/business/customer-stories/holidays-extras-codex": "2026-11-12T23:00:01+00:00",
     "https://openai.com/business/customer-stories/ifood": "2026-11-24T23:00:01+00:00",
     "https://openai.com/business/customer-stories/intentful-dots": "2026-11-24T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/intuit": "2026-12-03T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/leave-a-nest": "2026-12-03T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/momentic": "2026-12-03T23:00:01+00:00",
     "https://openai.com/business/customer-stories/netomi-2026": "2026-11-30T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/pillsbury": "2026-12-03T23:00:01+00:00",
     "https://openai.com/business/customer-stories/revolut": "2026-11-17T23:00:01+00:00",
     "https://openai.com/business/customer-stories/richpanel-ai-customer-support": "2026-11-23T23:00:01+00:00",
     "https://openai.com/business/customer-stories/shield": "2026-11-14T23:00:01+00:00",
@@ -9079,6 +9111,7 @@
     "https://openai.com/index/how-to-connect-ai-usage-to-business-value": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/how-we-detect-frontier-model-misalignment": "2026-10-29T23:00:01+00:00",
+    "https://openai.com/index/how-we-measure-alignment": "2026-12-03T23:00:01+00:00",
     "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/how-we-will-do-better-for-australia": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/hp-frontier-partnership": "2026-09-30T17:33:00+00:00",
@@ -9237,6 +9270,7 @@
     "https://openai.com/index/jiostar-vijay-seshadri": "2026-11-11T23:00:01+00:00",
     "https://openai.com/index/john-deere-justin-rose": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/joint-statement-from-openai-and-microsoft": "2026-09-30T17:33:00+00:00",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03T23:00:01+00:00",
     "https://openai.com/index/jukebox": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/jump-trading": "2026-10-07T23:00:01+00:00",
     "https://openai.com/index/k-12-educators-practical-skills": "2026-09-30T17:33:00+00:00",
@@ -9925,11 +9959,13 @@
     "t:howcheckpointacceleratesvulnerabilityresearchwithdaybreak": "2026-10-27T23:00:01+00:00",
     "t:howciscodefendsatmachinespeedwithopenai": "2026-11-03T23:00:01+00:00",
     "t:howfanaticsandopenaistreamlinethefanexperience": "2026-10-26T23:00:01+00:00",
+    "t:howgodaddybringsopenaidaybreakintoeverydaysecuritywork": "2026-12-03T23:00:01+00:00",
     "t:howgrupoboticriousesaitostrengthenhumanconnections": "2026-10-28T23:00:01+00:00",
     "t:howifoodscalescodingagentsacross15000repositories": "2026-11-24T23:00:01+00:00",
     "t:howintentfulusesdotstomakemoretimeforgrowth": "2026-11-24T23:00:01+00:00",
     "t:howitaisbuildinggenerativeaiforitsentirecustomerbase": "2026-10-17T23:00:01+00:00",
     "t:howjumptradingisscalingquantresearchwithchatgpt": "2026-10-07T23:00:01+00:00",
+    "t:howleaveanestsciocaughtanoutdatedslidewithhisdot": "2026-12-03T23:00:01+00:00",
     "t:howlocalizareorganizedworkaroundgenerativeai": "2026-10-28T23:00:01+00:00",
     "t:howopenaisperformancefactorykeepschatgptfast": "2026-11-19T23:00:01+00:00",
     "t:howopenaiuseschatgptatlasatwork": "2026-10-09T23:00:01+00:00",
@@ -9943,6 +9979,7 @@
     "t:howvistaprinthelpssmallbusinessesgetthewordout": "2026-11-17T23:00:01+00:00",
     "t:howwebuiltchatgptsnoveladstackforusertrustandrelevance": "2026-10-21T23:00:01+00:00",
     "t:howwedetectfrontiermodelmisalignment": "2026-10-29T23:00:01+00:00",
+    "t:howwemeasurealignment": "2026-12-03T23:00:01+00:00",
     "t:insidegpt5forwork": "2026-10-09T23:00:01+00:00",
     "t:insidethecodexsandbox": "2026-11-18T23:00:01+00:00",
     "t:introducingbusinessesinchatgpt": "2026-11-10T23:00:01+00:00",
@@ -9953,7 +9990,9 @@
     "t:introducingimages26": "2026-11-05T23:00:01+00:00",
     "t:introducingopenaiforchile": "2026-11-17T23:00:01+00:00",
     "t:introducingthegridprotectorsprogram": "2026-11-02T23:00:01+00:00",
+    "t:intuitandopenaibuildnightfalcontosecurecomplexworkflows": "2026-12-03T23:00:01+00:00",
     "t:jiostarschiefarchitectonaidiscoveryat500muserscale": "2026-11-11T23:00:01+00:00",
+    "t:jointstatementontransitiontopostquantumcryptography": "2026-12-03T23:00:01+00:00",
     "t:kukenindustriessearches70yearsofdrawingsinminutes": "2026-11-09T23:00:01+00:00",
     "t:legalonhalvescodexcostswhilemaintainingdevelopmentspeed": "2026-10-09T23:00:01+00:00",
     "t:legoraisbuildingtheagenticoperatingsystemforlegalwork": "2026-10-28T23:00:01+00:00",
@@ -9964,6 +10003,7 @@
     "t:marketresearchwithchatgpt": "2026-10-09T23:00:01+00:00",
     "t:measuringhowaiagentshandleeverydaywetlabscience": "2026-11-06T23:00:01+00:00",
     "t:mergebuildsproductandbusinesstoolswithopenaitechnology": "2026-11-06T23:00:01+00:00",
+    "t:momenticbuildssoftwareteststhatadaptasproductschange": "2026-12-03T23:00:01+00:00",
     "t:morewaystomovecareforwardwithchatgptforhealthcare": "2026-11-16T23:00:01+00:00",
     "t:netomiunlockstheagenticwebfortheenterprise": "2026-11-30T23:00:01+00:00",
     "t:newinchatgptforbusinessapril2025": "2026-11-10T23:00:01+00:00",
@@ -9987,6 +10027,7 @@
     "t:peoplemustremainincontrolofthefuture": "2026-11-30T23:00:01+00:00",
     "t:perplexityandintelligence": "2026-11-22T23:00:01+00:00",
     "t:personalizechatgptwithcustominstructions": "2026-10-09T23:00:01+00:00",
+    "t:pillsburyisrethinkingaccesstoitscollectivelegalknowledge": "2026-12-03T23:00:01+00:00",
     "t:polloaiturnscreativeideasintocampaignswithopenai": "2026-10-08T23:00:01+00:00",
     "t:preparingournextsecuritysprinttohardenopenai": "2026-11-03T23:00:01+00:00",
     "t:prototypingwithcanvasinchatgpt": "2026-10-09T23:00:01+00:00",
@@ -10166,6 +10207,7 @@
     "https://www.youtube.com/watch?v=8aGMLbS3NAo": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=9H5y9Uag8AA": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=FP25dmOnKb8": "2026-11-06T23:00:01+00:00",
+    "https://www.youtube.com/watch?v=HuN0vGI3xok": "2026-12-03T23:00:01+00:00",
     "https://www.youtube.com/watch?v=NcROXiN_cdE": "2026-11-06T23:00:01+00:00",
     "https://www.youtube.com/watch?v=NqQnHWa-Vxs": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=P1s0L_RQ5MU": "2026-10-29T23:00:01+00:00",
