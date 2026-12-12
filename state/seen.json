@@ -19,8 +19,8 @@
      0
     ],
     "arxiv-robotics": [
-     400,
-     103
+     323,
+     0
     ],
     "bostondynamics-blog": [
      12,
@@ -32,11 +32,11 @@
     ],
     "deepmind-blog": [
      100,
-     1
+     0
     ],
     "deepmind-youtube": [
      15,
-     1
+     0
     ],
     "figure-news": [
      21,
@@ -47,7 +47,7 @@
      0
     ],
     "gh-deepmind": [
-     52,
+     59,
      0
     ],
     "gh-isaac-sim": [
@@ -56,15 +56,15 @@
     ],
     "gh-meta": [
      66,
-     2
+     1
     ],
     "gh-nvidia": [
-     77,
-     0
+     74,
+     1
     ],
     "gh-nvlabs": [
-     60,
-     1
+     59,
+     2
     ],
     "gh-physical-intelligence": [
      6,
@@ -92,7 +92,7 @@
     ],
     "google-research-blog": [
      100,
-     1
+     0
     ],
     "hf-lerobot": [
      40,
@@ -100,7 +100,7 @@
     ],
     "hf-nvidia": [
      80,
-     2
+     3
     ],
     "meta-ai-blog": [
      100,
@@ -112,7 +112,7 @@
     ],
     "nvidia-developer-blog": [
      100,
-     1
+     0
     ],
     "nvidia-gear": [
      2,
@@ -124,11 +124,11 @@
     ],
     "nvidia-youtube": [
      15,
-     1
+     0
     ],
     "openai-news": [
      1459,
-     2
+     0
     ],
     "pi-blog": [
      30,
@@ -148,19 +148,19 @@
     ],
     "unitree-youtube": [
      15,
-     1
+     0
     ]
    },
    "errors": {},
-   "items_posted": 12,
-   "run": "2026-12-11T22:42:23+00:00",
+   "items_posted": 3,
+   "run": "2026-12-12T22:41:33+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-11T22:42:23.512742+00:00"
+  "last_run": "2026-12-12T22:41:33.191274+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -7360,6 +7360,7 @@
     "gh:facebookresearch/logbook": "2026-10-05T23:00:01+00:00",
     "gh:facebookresearch/loopmap": "2026-12-07T23:00:01+00:00",
     "gh:facebookresearch/luxremix-dataset": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/map-anything": "2026-12-12T23:00:01+00:00",
     "gh:facebookresearch/mcp-tool-authorization": "2026-12-03T23:00:01+00:00",
     "gh:facebookresearch/memlife": "2026-11-04T23:00:01+00:00",
     "gh:facebookresearch/memo-pro-agent": "2026-10-21T23:00:01+00:00",
@@ -7618,6 +7619,7 @@
     "gh:nvidia/kumo-ts": "2026-10-06T23:00:01+00:00",
     "gh:nvidia/kvpress": "2026-10-25T23:00:01+00:00",
     "gh:nvidia/libnst": "2026-12-04T23:00:01+00:00",
+    "gh:nvidia/libnvidia-container": "2026-12-12T23:00:01+00:00",
     "gh:nvidia/local-ai-inference-recipes": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/local-inference": "2026-10-27T23:00:01+00:00",
     "gh:nvidia/lstp-config": "2026-09-30T17:33:00+00:00",
@@ -7787,6 +7789,7 @@
   "gh-nvlabs": {
    "bootstrapped": "2026-09-30T17:32:46+00:00",
    "seen": {
+    "gh:nvlabs/acare": "2026-12-12T23:00:01+00:00",
     "gh:nvlabs/accelerated_tn_ptsbe": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/ace-rtl": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/alpagym": "2026-09-30T17:33:00+00:00",
@@ -7869,6 +7872,7 @@
     "gh:nvlabs/rl-for-real": "2026-11-23T23:00:01+00:00",
     "gh:nvlabs/robolab": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/robovolo": "2026-09-30T17:33:00+00:00",
+    "gh:nvlabs/sage": "2026-12-12T23:00:01+00:00",
     "gh:nvlabs/sana": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/scal3r": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/schedulestream": "2026-10-16T23:00:01+00:00",
@@ -8333,6 +8337,7 @@
     "hf:datasets:nvidia/nemotron-rl-jailbreak-robustness-v1": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/nemotron-rl-lightning-training-blend": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/nemotron-rl-litmus-bench-v0.2": "2026-10-15T23:00:01+00:00",
+    "hf:datasets:nvidia/nemotron-rl-litmus-bench-v0.3": "2026-12-12T23:00:01+00:00",
     "hf:datasets:nvidia/nemotron-rl-science-v1": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/nemotron-sft-agentic-finance-v1": "2026-10-15T23:00:01+00:00",
     "hf:datasets:nvidia/nemotron-sft-agentic-v4": "2026-10-15T23:00:01+00:00",
@@ -8417,6 +8422,7 @@
     "hf:models:nvidia/deepseek-v4-pro-nvfp4-dspark": "2026-09-30T17:33:00+00:00",
     "hf:models:nvidia/deepseek-v4.1-flash-1017-nvfp4": "2026-10-30T23:00:01+00:00",
     "hf:models:nvidia/deepseek-v4.1-flash-nvfp4": "2026-09-30T17:33:00+00:00",
+    "hf:models:nvidia/diffusiongemma-26b-a4b-it-nvfp4-solospec": "2026-12-12T23:00:01+00:00",
     "hf:models:nvidia/egohand-v1": "2026-09-30T17:33:00+00:00",
     "hf:models:nvidia/egohand-v2-ea": "2026-12-08T23:00:01+00:00",
     "hf:models:nvidia/failure-gen-yam-bimanual-inference": "2026-12-04T23:00:01+00:00",
@@ -8485,6 +8491,7 @@
     "hf:models:nvidia/nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4": "2026-09-30T17:33:00+00:00",
     "hf:models:nvidia/nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4-dflash": "2026-09-30T17:33:00+00:00",
     "hf:models:nvidia/nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4-dspark": "2026-09-30T17:33:00+00:00",
+    "hf:models:nvidia/nvidia-nemotron-3.5-lightning-30b-a3b-solospec": "2026-12-12T23:00:01+00:00",
     "hf:models:nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-base-bf16": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-bf16": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4": "2026-10-15T23:00:01+00:00",
