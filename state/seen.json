@@ -19,7 +19,7 @@
      0
     ],
     "arxiv-robotics": [
-     323,
+     207,
      0
     ],
     "bostondynamics-blog": [
@@ -47,7 +47,7 @@
      0
     ],
     "gh-deepmind": [
-     59,
+     61,
      0
     ],
     "gh-isaac-sim": [
@@ -55,16 +55,16 @@
      0
     ],
     "gh-meta": [
-     66,
-     1
+     67,
+     0
     ],
     "gh-nvidia": [
-     74,
-     1
+     76,
+     3
     ],
     "gh-nvlabs": [
      59,
-     2
+     0
     ],
     "gh-physical-intelligence": [
      6,
@@ -100,7 +100,7 @@
     ],
     "hf-nvidia": [
      80,
-     3
+     0
     ],
     "meta-ai-blog": [
      100,
@@ -152,15 +152,15 @@
     ]
    },
    "errors": {},
-   "items_posted": 3,
-   "run": "2026-12-12T22:41:33+00:00",
+   "items_posted": 0,
+   "run": "2026-12-13T22:41:51+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-12T22:41:33.191274+00:00"
+  "last_run": "2026-12-13T22:41:51.038148+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -7485,6 +7485,7 @@
     "gh:nvidia/ai-cloud-validation": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/ai-factory-operations-agent": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/aicr": "2026-09-30T17:33:00+00:00",
+    "gh:nvidia/ais-etl": "2026-12-13T23:00:01+00:00",
     "gh:nvidia/ais-k8s": "2026-10-30T23:00:01+00:00",
     "gh:nvidia/aistore": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/anchor-bench": "2026-10-29T23:00:01+00:00",
@@ -7511,6 +7512,7 @@
     "gh:nvidia/cosmos": "2026-10-06T23:00:01+00:00",
     "gh:nvidia/cosmos-framework": "2026-10-10T23:00:01+00:00",
     "gh:nvidia/cu_hpc_hmmer": "2026-12-03T23:00:01+00:00",
+    "gh:nvidia/cubql": "2026-12-13T23:00:01+00:00",
     "gh:nvidia/cucascade": "2026-10-02T23:00:01+00:00",
     "gh:nvidia/cucollections": "2026-10-10T23:00:01+00:00",
     "gh:nvidia/cuda-python": "2026-09-30T17:33:00+00:00",
@@ -7549,6 +7551,7 @@
     "gh:nvidia/dbcompiler": "2026-12-02T23:00:01+00:00",
     "gh:nvidia/dcgm": "2026-11-24T23:00:01+00:00",
     "gh:nvidia/dcgm-exporter": "2026-11-02T23:00:01+00:00",
+    "gh:nvidia/deepeert": "2026-12-13T23:00:01+00:00",
     "gh:nvidia/deepops": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/deepstream": "2026-10-01T05:51:05+00:00",
     "gh:nvidia/dgx-cloud-examples": "2026-11-15T23:00:01+00:00",
