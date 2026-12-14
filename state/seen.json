@@ -19,8 +19,8 @@
      0
     ],
     "arxiv-robotics": [
-     207,
-     0
+     195,
+     98
     ],
     "bostondynamics-blog": [
      12,
@@ -28,7 +28,7 @@
     ],
     "bostondynamics-youtube": [
      15,
-     0
+     1
     ],
     "deepmind-blog": [
      100,
@@ -36,7 +36,7 @@
     ],
     "deepmind-youtube": [
      15,
-     0
+     1
     ],
     "figure-news": [
      21,
@@ -47,7 +47,7 @@
      0
     ],
     "gh-deepmind": [
-     61,
+     66,
      0
     ],
     "gh-isaac-sim": [
@@ -55,16 +55,16 @@
      0
     ],
     "gh-meta": [
-     67,
-     0
+     64,
+     7
     ],
     "gh-nvidia": [
-     76,
-     3
+     75,
+     1
     ],
     "gh-nvlabs": [
      59,
-     0
+     2
     ],
     "gh-physical-intelligence": [
      6,
@@ -100,7 +100,7 @@
     ],
     "hf-nvidia": [
      80,
-     0
+     1
     ],
     "meta-ai-blog": [
      100,
@@ -108,11 +108,11 @@
     ],
     "nvidia-blog": [
      18,
-     0
+     1
     ],
     "nvidia-developer-blog": [
      100,
-     0
+     2
     ],
     "nvidia-gear": [
      2,
@@ -127,8 +127,8 @@
      0
     ],
     "openai-news": [
-     1459,
-     0
+     1463,
+     4
     ],
     "pi-blog": [
      30,
@@ -144,7 +144,7 @@
     ],
     "tri-news": [
      100,
-     0
+     1
     ],
     "unitree-youtube": [
      15,
@@ -152,15 +152,15 @@
     ]
    },
    "errors": {},
-   "items_posted": 0,
-   "run": "2026-12-13T22:41:51+00:00",
+   "items_posted": 17,
+   "run": "2026-12-14T22:42:40+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-13T22:41:51.038148+00:00"
+  "last_run": "2026-12-14T22:42:40.007852+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -6769,7 +6769,105 @@
     "arxiv:2612.17322": "2026-12-11T23:00:01+00:00",
     "arxiv:2612.17324": "2026-12-11T23:00:01+00:00",
     "arxiv:2612.17331": "2026-12-11T23:00:01+00:00",
-    "arxiv:2612.17334": "2026-12-11T23:00:01+00:00"
+    "arxiv:2612.17334": "2026-12-11T23:00:01+00:00",
+    "arxiv:2612.17501": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17522": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17541": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17563": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17571": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17605": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17623": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17667": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17670": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17691": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17692": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17694": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17733": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17736": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17737": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17745": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17748": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17758": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17761": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17766": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17795": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17805": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17806": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17848": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17858": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17870": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17873": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17877": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17894": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17913": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17922": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17955": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17963": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.17981": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18007": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18017": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18040": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18043": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18062": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18067": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18077": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18078": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18079": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18100": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18126": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18131": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18140": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18169": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18174": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18192": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18207": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18211": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18219": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18220": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18229": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18237": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18240": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18242": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18243": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18276": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18284": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18295": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18313": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18343": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18377": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18383": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18388": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18391": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18396": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18403": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18413": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18449": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18451": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18505": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18506": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18550": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18555": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18627": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18632": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18633": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18637": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18668": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18679": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18693": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18760": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18778": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18798": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18814": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18815": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18819": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18894": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18926": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18940": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18951": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.18985": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.19001": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.19032": "2026-12-14T23:00:02+00:00",
+    "arxiv:2612.19034": "2026-12-14T23:00:02+00:00"
    }
   },
   "bostondynamics-blog": {
@@ -6817,6 +6915,7 @@
     "https://www.youtube.com/watch?v=NL65Awuv8gU": "2026-11-09T23:00:01+00:00",
     "https://www.youtube.com/watch?v=V1Lxp-Q6Y9g": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=cCNkgD3qXvg": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/watch?v=dAGfdmZ6ZuY": "2026-12-14T23:00:02+00:00",
     "https://www.youtube.com/watch?v=dP_i7hRvGpE": "2026-10-15T23:00:01+00:00",
     "https://www.youtube.com/watch?v=em5RQCq5zyc": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=ezPLXk78Cfk": "2026-09-30T17:33:00+00:00",
@@ -7013,6 +7112,7 @@
     "https://www.youtube.com/watch?v=O9-650iHAls": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=OMJP67YRNXc": "2026-12-01T23:00:01+00:00",
     "https://www.youtube.com/watch?v=O_EWbnkjXdk": "2026-09-30T17:33:00+00:00",
+    "https://www.youtube.com/watch?v=PG61RxSb-Sk": "2026-12-14T23:00:02+00:00",
     "https://www.youtube.com/watch?v=U0aToL5C-bQ": "2026-09-30T17:33:00+00:00",
     "https://www.youtube.com/watch?v=XIuZWuY_MB0": "2026-12-03T23:00:01+00:00",
     "https://www.youtube.com/watch?v=_6jZlnRsXXQ": "2026-09-30T17:33:00+00:00",
@@ -7305,6 +7405,7 @@
     "gh:facebookresearch/brain-perception-decoder": "2026-12-10T23:00:01+00:00",
     "gh:facebookresearch/brain2qwerty": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/cdeets": "2026-12-03T23:00:01+00:00",
+    "gh:facebookresearch/code-proof": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/compression_bench": "2026-12-07T23:00:01+00:00",
     "gh:facebookresearch/content-seal": "2026-11-05T23:00:01+00:00",
     "gh:facebookresearch/context-language-models": "2026-09-30T17:33:00+00:00",
@@ -7322,6 +7423,7 @@
     "gh:facebookresearch/early_stage_retrieval": "2026-10-14T23:00:01+00:00",
     "gh:facebookresearch/efm3d": "2026-10-20T23:00:01+00:00",
     "gh:facebookresearch/egagent": "2026-10-07T23:00:01+00:00",
+    "gh:facebookresearch/ego4d": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/egobabyvlm": "2026-11-03T23:00:01+00:00",
     "gh:facebookresearch/egoblur": "2026-11-14T23:00:01+00:00",
     "gh:facebookresearch/emores-tts": "2026-09-30T17:33:00+00:00",
@@ -7337,6 +7439,7 @@
     "gh:facebookresearch/free-range-gaussians": "2026-11-13T23:00:01+00:00",
     "gh:facebookresearch/fuxi": "2026-12-02T23:00:01+00:00",
     "gh:facebookresearch/gamut": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/gate-delivery-control-replay": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/gazewam": "2026-12-04T23:00:01+00:00",
     "gh:facebookresearch/gcm": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/generic-grouping": "2026-12-09T23:00:01+00:00",
@@ -7344,6 +7447,7 @@
     "gh:facebookresearch/genia": "2026-10-09T23:00:01+00:00",
     "gh:facebookresearch/grog3d": "2026-12-10T23:00:01+00:00",
     "gh:facebookresearch/gslm2": "2026-10-31T23:00:01+00:00",
+    "gh:facebookresearch/hace": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/hand_tracking_toolkit": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/hear_voice_bias_benchmark": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/holistictraceanalysis": "2026-09-30T17:33:00+00:00",
@@ -7354,7 +7458,9 @@
     "gh:facebookresearch/jep-av": "2026-11-26T23:00:01+00:00",
     "gh:facebookresearch/kats": "2026-10-01T05:51:05+00:00",
     "gh:facebookresearch/laxe": "2026-12-11T23:00:01+00:00",
+    "gh:facebookresearch/lean-compcert": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/lean_kernel_verify": "2026-10-28T23:00:01+00:00",
+    "gh:facebookresearch/leanified-hoare-logic": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/learning_regularization_structure_for_biosignal_template_estimation": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/logact": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/logbook": "2026-10-05T23:00:01+00:00",
@@ -7408,6 +7514,7 @@
     "gh:facebookresearch/projectaria_hloc_example": "2026-11-19T23:00:01+00:00",
     "gh:facebookresearch/projectaria_timecode_bridge": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/projectaria_tools": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/proofcert": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/provenchance": "2026-12-10T23:00:01+00:00",
     "gh:facebookresearch/proxymate": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/pytorch3d": "2026-09-30T17:33:00+00:00",
@@ -7540,6 +7647,7 @@
     "gh:nvidia/cuphoton": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cupotential": "2026-11-16T23:00:01+00:00",
     "gh:nvidia/cupqc": "2026-12-08T23:00:01+00:00",
+    "gh:nvidia/cuquantum": "2026-12-14T23:00:02+00:00",
     "gh:nvidia/curf": "2026-12-01T23:00:01+00:00",
     "gh:nvidia/cuspa": "2026-09-30T17:33:00+00:00",
     "gh:nvidia/cutile-python": "2026-10-03T23:30:47+00:00",
@@ -7819,6 +7927,7 @@
     "gh:nvlabs/cutile-rs": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/cvdp_benchmark": "2026-12-02T23:00:01+00:00",
     "gh:nvlabs/deep-personalization": "2026-11-16T23:00:01+00:00",
+    "gh:nvlabs/dex": "2026-12-14T23:00:02+00:00",
     "gh:nvlabs/dexplore": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/doper": "2026-11-17T23:00:01+00:00",
     "gh:nvlabs/droidplus": "2026-09-30T17:33:00+00:00",
@@ -7827,6 +7936,7 @@
     "gh:nvlabs/earli": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/edaflowqa": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/enpire": "2026-09-30T17:33:00+00:00",
+    "gh:nvlabs/fabrics": "2026-12-14T23:00:02+00:00",
     "gh:nvlabs/falcor2": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/falcor2-data": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/fast-foundationstereo": "2026-09-30T17:33:00+00:00",
@@ -8385,6 +8495,7 @@
     "hf:models:nvidia/agile_one_s_place_ssd_n17_24050": "2026-10-09T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_place_ssd_n2_1260": "2026-10-10T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_walk_n2_1680": "2026-10-09T23:00:01+00:00",
+    "hf:models:nvidia/alpamayo2-edge-dflash2": "2026-12-14T23:00:02+00:00",
     "hf:models:nvidia/alpamayo2-edge-robotics": "2026-12-03T23:00:01+00:00",
     "hf:models:nvidia/ardy-soma-rp-30fps-kimodorep-horizon60": "2026-10-15T23:00:01+00:00",
     "hf:models:nvidia/asenavln-4b": "2026-12-02T23:00:01+00:00",
@@ -8954,6 +9065,7 @@
     "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams": "2026-11-13T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": "2026-12-02T23:00:01+00:00",
     "https://blogs.nvidia.com/blog/ian-buck-sc26": "2026-11-17T23:00:01+00:00",
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": "2026-12-14T23:00:02+00:00",
     "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/jensen-huang-dreamforce": "2026-09-30T17:33:00+00:00",
     "https://blogs.nvidia.com/blog/kazakhstan-ai-compute-ecosystem": "2026-10-23T23:00:01+00:00",
@@ -9104,6 +9216,7 @@
     "t:thinlightandbuiltforeverythingnvidiartxsparkwindowslaptopsgainnewmodelsagenttoolsandgames": "2026-10-28T23:00:01+00:00",
     "t:veradeliversthebestofbothworldshighestthroughputandfastestagents": "2026-11-05T23:00:01+00:00",
     "t:whatmattersisdoingitusdepartmentofenergysdarogilandnvidiasianbuckongenesismissionsfirstyear": "2026-12-02T23:00:01+00:00",
+    "t:whatshouldcompaniesinvestinwhenaimodelskeepgettingbetter": "2026-12-14T23:00:02+00:00",
     "t:whytelecomoperatorsarebuildingtheiraistrategyonopenmodels": "2026-10-06T23:00:01+00:00"
    }
   },
@@ -9161,6 +9274,7 @@
     "https://developer.nvidia.com/blog/developing-nemotron-3-5-lightning-nvfp4-with-qad-using-nvidia-model-optimizer": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/developing-nvidia-holoscan-applications-with-cli-skills-and-ai-coding-agents": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution": "2026-11-03T23:00:01+00:00",
+    "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": "2026-12-14T23:00:02+00:00",
     "https://developer.nvidia.com/blog/doca-gpunetio-gda-ki-unified-gpu-networking": "2026-10-06T23:00:01+00:00",
     "https://developer.nvidia.com/blog/efficient-moe-training-for-biological-foundation-models": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": "2026-12-03T23:00:01+00:00",
@@ -9248,6 +9362,7 @@
     "https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games": "2026-10-27T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform": "2026-10-13T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": "2026-12-01T23:00:01+00:00",
+    "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": "2026-12-14T23:00:02+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt": "2026-09-30T17:33:00+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": "2026-11-16T23:00:01+00:00",
     "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0": "2026-11-16T23:00:01+00:00",
@@ -9347,6 +9462,7 @@
     "t:developinganaifactorydigitaltwinwithanagentassistedworkflow": "2026-10-21T23:00:01+00:00",
     "t:developnvidiaoptixapplicationsfasterwithmockoptix": "2026-12-10T23:00:01+00:00",
     "t:diagnosedistributedaiworkloadfailureswithnvidiaattribution": "2026-11-03T23:00:01+00:00",
+    "t:discoverreusablemipalgorithmswithcodingagentsandnvidiacuopt": "2026-12-14T23:00:02+00:00",
     "t:enablereasoningbasedroboticnavigationwithnvidiaalpamayo": "2026-12-03T23:00:01+00:00",
     "t:enablingrealtimeaiforscientificinstrumentswithgpunativedataacquisition": "2026-11-19T23:00:01+00:00",
     "t:evaluatinggpunodehealthinaifactorieswithnvidiahealthvalidation": "2026-12-08T23:00:01+00:00",
@@ -9385,6 +9501,7 @@
     "t:nvidiartxsparkpowersneuralrenderingandaicharactersingames": "2026-10-27T23:00:01+00:00",
     "t:nvidiarunaiisnowopensourceaspartofnvidiadsxaifactoryplatform": "2026-10-13T23:00:01+00:00",
     "t:nvidiaspacecomputingplatformexpandscomputinginorbitandacceleratesgeospatialagents": "2026-12-01T23:00:01+00:00",
+    "t:nvidiatensorrtllmdeliversfastestmlperfv61rltrainingonnvidiaverarubin": "2026-12-14T23:00:02+00:00",
     "t:nvidiaverarubinnvl72achievesupto2xblackwellultraperformanceinmlperftrainingv61": "2026-11-16T23:00:01+00:00",
     "t:nvidiaverarubinnvl72leadsagenticinferenceperformanceonmlperfendpointsv10": "2026-11-16T23:00:01+00:00",
     "t:optimizingagentreliabilityandtoolcallingefficiencyforchipdesignusingnvidianemogym": "2026-10-14T23:00:01+00:00",
@@ -9636,6 +9753,7 @@
     "https://openai.com/business/customer-stories/ada": "2026-11-10T23:00:01+00:00",
     "https://openai.com/business/customer-stories/blue-j": "2026-11-10T23:00:01+00:00",
     "https://openai.com/business/customer-stories/clay-plugins-openai": "2026-11-25T23:00:01+00:00",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-14T23:00:02+00:00",
     "https://openai.com/business/customer-stories/godaddy": "2026-12-03T23:00:01+00:00",
     "https://openai.com/business/customer-stories/gondola": "2026-11-13T23:00:01+00:00",
     "https://openai.com/business/customer-stories/hebbia": "2026-11-20T23:00:01+00:00",
@@ -10438,6 +10556,7 @@
     "https://openai.com/index/invideo-builds-with-gpt-6-astra": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/inworld-ai-DO-NOT-PUBLISH": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/ironclad": "2026-09-30T17:33:00+00:00",
+    "https://openai.com/index/is-insurance-the-answer": "2026-12-14T23:00:02+00:00",
     "https://openai.com/index/itau-generative-ai": "2026-10-17T23:00:01+00:00",
     "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/jalapeno-first-results": "2026-09-30T17:33:00+00:00",
@@ -10514,6 +10633,7 @@
     "https://openai.com/index/mazda-openai-automotive-design-astra": "2026-12-09T23:00:01+00:00",
     "https://openai.com/index/measuring-goodharts-law": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": "2026-11-06T23:00:01+00:00",
+    "https://openai.com/index/meet-skydive": "2026-12-14T23:00:02+00:00",
     "https://openai.com/index/memory-and-new-controls-for-chatgpt": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/mercado-libre": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/mercari": "2026-09-30T17:33:00+00:00",
@@ -10576,6 +10696,7 @@
     "https://openai.com/index/nonprofit-commission-guidance": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/nonprofit-commission-report": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/norad-holiday-collaboration": "2026-09-30T17:33:00+00:00",
+    "https://openai.com/index/norad-tracks-santa-2026": "2026-12-14T23:00:02+00:00",
     "https://openai.com/index/notion": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/ntt-data": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/nubank": "2026-09-30T17:33:00+00:00",
@@ -11074,6 +11195,7 @@
     "t:asanacutsmodelcosts76xinbrowsertestswithgpt61sol": "2026-10-09T23:00:01+00:00",
     "t:asteptowarddefiningthestandardmodelonalattice": "2026-11-15T23:00:01+00:00",
     "t:astraforlawleadsinlegalintelligence": "2026-11-17T23:00:01+00:00",
+    "t:atcoderabbitadesignerturnsideasintosoftwarewithcodex": "2026-12-14T23:00:02+00:00",
     "t:atholidayextrasdotsgettoworkbeforeanyoneasks": "2026-11-16T23:00:01+00:00",
     "t:athousandfewerpathstoroot": "2026-11-04T23:00:01+00:00",
     "t:atlassianandopenaiexpandpartnershiptoturnenterpriseknowledgeintoaction": "2026-10-06T23:00:01+00:00",
@@ -11185,6 +11307,7 @@
     "t:introducingthegridprotectorsprogram": "2026-11-02T23:00:01+00:00",
     "t:intuitandopenaibuildnightfalcontosecurecomplexworkflows": "2026-12-03T23:00:01+00:00",
     "t:investinginsanfrancisco": "2026-12-10T23:00:01+00:00",
+    "t:isinsurancetheanswer": "2026-12-14T23:00:02+00:00",
     "t:jiostarschiefarchitectonaidiscoveryat500muserscale": "2026-11-11T23:00:01+00:00",
     "t:jointstatementfromopenaiandanthropiconrecentadvancesincryptography": "2026-12-05T23:00:01+00:00",
     "t:jointstatementontransitiontopostquantumcryptography": "2026-12-03T23:00:01+00:00",
@@ -11208,6 +11331,7 @@
     "t:openaiandawsexpandpartnershipatreinvent": "2026-12-01T23:00:01+00:00",
     "t:openaiandciscointroduceshirudo": "2026-11-23T23:00:01+00:00",
     "t:openaiandmoonshotpartnertointroduceearlierinterventionstohelppreventviolencerelatedharm": "2026-12-09T23:00:01+00:00",
+    "t:openaiandnoradbringmoreholidaymagictonoradtrackssanta": "2026-12-14T23:00:02+00:00",
     "t:openaiandpolandsnaskpartnertoadvanceaisafetyandsecurity": "2026-10-23T23:00:01+00:00",
     "t:openaiandsalesforceexpandpartnershiptobringsalesforceworkflowstochatgptanddots": "2026-12-02T23:00:01+00:00",
     "t:openaiandservicenowexpandpartnershipacrossenterpriseworkflows": "2026-10-28T23:00:01+00:00",
@@ -11548,6 +11672,7 @@
     "gnews:triceodrgillprattappointedtoyotamotorcorporationtmcfellow": "2026-10-06T23:00:01+00:00",
     "gnews:triceodrgillprattinterviewedonautonocast": "2026-10-22T23:00:01+00:00",
     "gnews:tricontributestotoyotasnewlqconceptvehicle": "2026-10-01T05:50:24+00:00",
+    "gnews:tricreatesventurecapitalsubsidiarytomakeearlystagetechnologyinvestments": "2026-12-14T23:00:02+00:00",
     "gnews:tridemonstratesprogressinadvancedtechnologyresearch": "2026-11-09T23:00:01+00:00",
     "gnews:triestablisheseverdeeperrootsinannarbortechcommunitywiththirdusresearchfacility": "2026-10-22T23:00:01+00:00",
     "gnews:trifundscornelluniversitycleanenergymaterialsresearch": "2026-10-10T23:00:01+00:00",
@@ -11673,6 +11798,7 @@
     "t:triceodrgillprattappointedtoyotamotorcorporationtmcfellow": "2026-10-06T23:00:01+00:00",
     "t:triceodrgillprattinterviewedonautonocast": "2026-10-22T23:00:01+00:00",
     "t:tricontributestotoyotasnewlqconceptvehicle": "2026-10-01T05:50:24+00:00",
+    "t:tricreatesventurecapitalsubsidiarytomakeearlystagetechnologyinvestments": "2026-12-14T23:00:02+00:00",
     "t:tridemonstratesprogressinadvancedtechnologyresearch": "2026-11-09T23:00:01+00:00",
     "t:triestablisheseverdeeperrootsinannarbortechcommunitywiththirdusresearchfacility": "2026-10-22T23:00:01+00:00",
     "t:trifundscornelluniversitycleanenergymaterialsresearch": "2026-10-10T23:00:01+00:00",
