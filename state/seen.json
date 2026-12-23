@@ -19,12 +19,12 @@
      0
     ],
     "arxiv-robotics": [
-     311,
-     221
+     331,
+     122
     ],
     "bostondynamics-blog": [
      12,
-     0
+     1
     ],
     "bostondynamics-youtube": [
      15,
@@ -32,7 +32,7 @@
     ],
     "deepmind-blog": [
      100,
-     1
+     0
     ],
     "deepmind-youtube": [
      15,
@@ -40,30 +40,30 @@
     ],
     "figure-news": [
      21,
-     1
+     0
     ],
     "figure-youtube": [
      15,
-     1
-    ],
-    "gh-deepmind": [
-     69,
-     1
-    ],
-    "gh-isaac-sim": [
-     13,
      0
     ],
+    "gh-deepmind": [
+     68,
+     0
+    ],
+    "gh-isaac-sim": [
+     14,
+     1
+    ],
     "gh-meta": [
-     77,
+     75,
      2
     ],
     "gh-nvidia": [
-     77,
-     2
+     75,
+     0
     ],
     "gh-nvlabs": [
-     60,
+     61,
      1
     ],
     "gh-physical-intelligence": [
@@ -84,7 +84,7 @@
     ],
     "gh-tri": [
      43,
-     1
+     0
     ],
     "gh-unitree": [
      50,
@@ -100,11 +100,11 @@
     ],
     "hf-nvidia": [
      80,
-     6
+     1
     ],
     "meta-ai-blog": [
      100,
-     1
+     0
     ],
     "nvidia-blog": [
      18,
@@ -127,8 +127,8 @@
      0
     ],
     "openai-news": [
-     1490,
-     4
+     1491,
+     1
     ],
     "pi-blog": [
      31,
@@ -144,7 +144,7 @@
     ],
     "tri-news": [
      100,
-     1
+     0
     ],
     "unitree-youtube": [
      15,
@@ -152,15 +152,15 @@
     ]
    },
    "errors": {},
-   "items_posted": 17,
-   "run": "2026-12-22T22:41:45+00:00",
+   "items_posted": 11,
+   "run": "2026-12-23T22:41:42+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-22T22:41:45.003497+00:00"
+  "last_run": "2026-12-23T22:41:42.269397+00:00"
  },
  "sources": {
   "1x-discover": {
@@ -7752,7 +7752,129 @@
     "arxiv:2612.35449": "2026-12-22T23:00:01+00:00",
     "arxiv:2612.35510": "2026-12-22T23:00:01+00:00",
     "arxiv:2612.35513": "2026-12-22T23:00:01+00:00",
-    "arxiv:2612.35514": "2026-12-22T23:00:01+00:00"
+    "arxiv:2612.35514": "2026-12-22T23:00:01+00:00",
+    "arxiv:2612.35592": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35608": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35640": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35689": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35704": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35707": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35732": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35759": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35837": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35866": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35882": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35884": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35890": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35894": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35942": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35944": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35951": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35960": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35965": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35966": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35975": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35977": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.35981": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36025": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36088": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36126": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36140": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36147": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36153": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36156": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36158": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36161": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36163": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36166": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36183": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36192": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36200": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36206": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36216": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36254": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36281": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36295": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36339": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36341": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36350": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36361": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36388": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36391": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36404": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36406": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36417": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36421": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36440": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36454": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36461": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36469": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36489": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36513": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36514": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36538": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36544": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36576": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36600": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36604": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36621": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36624": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36646": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36710": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36753": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36765": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36775": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36778": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36781": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36783": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36837": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36861": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36877": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36878": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36946": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.36972": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37020": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37032": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37035": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37079": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37085": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37123": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37151": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37182": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37187": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37206": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37219": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37225": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37227": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37229": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37232": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37237": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37273": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37306": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37314": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37328": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37408": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37427": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37438": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37446": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37516": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37522": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37531": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37544": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37560": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37569": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37604": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37610": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37619": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37628": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37657": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37685": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37691": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37699": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37721": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37736": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37738": "2026-12-23T23:00:01+00:00",
+    "arxiv:2612.37754": "2026-12-23T23:00:01+00:00"
    }
   },
   "bostondynamics-blog": {
@@ -7765,6 +7887,7 @@
     "https://bostondynamics.com/blog/ask-a-roboticist-meet-ethan": "2026-09-30T17:33:00+00:00",
     "https://bostondynamics.com/blog/ask-a-roboticist-meet-mark": "2026-09-30T17:33:00+00:00",
     "https://bostondynamics.com/blog/ask-a-roboticist-meet-taylor": "2026-09-30T17:33:00+00:00",
+    "https://bostondynamics.com/blog/atlas-evolution-from-research-robot-to-industrial-humanoid": "2026-12-23T23:00:01+00:00",
     "https://bostondynamics.com/blog/atlas-on-a-roll": "2026-11-09T23:00:01+00:00",
     "https://bostondynamics.com/blog/boston-dynamics-joins-dow-skillbridge-program": "2026-09-30T17:33:00+00:00",
     "https://bostondynamics.com/blog/breaking-down-data-silos-in-the-physical-world": "2026-11-17T23:00:01+00:00",
@@ -7781,6 +7904,7 @@
     "t:50millionboxesunloadedandcounting": "2026-12-02T23:00:01+00:00",
     "t:actionsandagentsforlonghorizonwork": "2026-12-16T23:00:01+00:00",
     "t:aretrospectiveonusesofbostondynamicsspotrobot": "2026-12-18T23:00:01+00:00",
+    "t:atlasevolutionfromresearchrobottoindustrialhumanoid": "2026-12-23T23:00:01+00:00",
     "t:breakingdowndatasilosinthephysicalworld": "2026-11-17T23:00:01+00:00",
     "t:introducingvisualvibrationinspection": "2026-12-08T23:00:01+00:00",
     "t:robothandsformodernaiandrealwork": "2026-10-05T23:00:01+00:00"
@@ -8281,6 +8405,7 @@
     "gh:isaac-sim/isaacautomator": "2026-09-30T17:33:00+00:00",
     "gh:isaac-sim/isaaclab": "2026-09-30T17:33:00+00:00",
     "gh:isaac-sim/isaaclab-arena": "2026-09-30T17:33:00+00:00",
+    "gh:isaac-sim/isaaclab_demos": "2026-12-23T23:00:01+00:00",
     "gh:isaac-sim/isaaclabevaltasks": "2026-09-30T17:33:00+00:00",
     "gh:isaac-sim/isaaclabtutorial": "2026-09-30T17:33:00+00:00",
     "gh:isaac-sim/isaacsim": "2026-09-30T17:33:00+00:00",
@@ -8333,6 +8458,7 @@
     "gh:facebookresearch/compression_bench": "2026-12-07T23:00:01+00:00",
     "gh:facebookresearch/content-seal": "2026-11-05T23:00:01+00:00",
     "gh:facebookresearch/context-language-models": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/cowtracker2": "2026-12-23T23:00:01+00:00",
     "gh:facebookresearch/cumbiostats": "2026-11-27T23:00:01+00:00",
     "gh:facebookresearch/date-anchor-outcome-replay": "2026-12-18T23:00:01+00:00",
     "gh:facebookresearch/dcperf": "2026-09-30T17:33:00+00:00",
@@ -8395,6 +8521,7 @@
     "gh:facebookresearch/lean_kernel_verify": "2026-10-28T23:00:01+00:00",
     "gh:facebookresearch/leanified-hoare-logic": "2026-12-14T23:00:02+00:00",
     "gh:facebookresearch/learning_regularization_structure_for_biosignal_template_estimation": "2026-09-30T17:33:00+00:00",
+    "gh:facebookresearch/locomotiondatabase": "2026-12-23T23:00:01+00:00",
     "gh:facebookresearch/logact": "2026-09-30T17:33:00+00:00",
     "gh:facebookresearch/logbook": "2026-10-05T23:00:01+00:00",
     "gh:facebookresearch/loopmap": "2026-12-07T23:00:01+00:00",
@@ -8976,6 +9103,7 @@
     "gh:nvlabs/sparda": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/sparr": "2026-10-31T23:00:01+00:00",
     "gh:nvlabs/spatialclaw": "2026-09-30T17:33:00+00:00",
+    "gh:nvlabs/split_rl": "2026-12-23T23:00:01+00:00",
     "gh:nvlabs/srl-controllers": "2026-11-21T23:00:01+00:00",
     "gh:nvlabs/strata": "2026-09-30T17:33:00+00:00",
     "gh:nvlabs/timetravelcontainer": "2026-11-25T23:00:01+00:00",
@@ -9268,6 +9396,7 @@
     "https://research.google/blog/towards-developing-future-ready-skills-with-generative-ai": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/towards-passive-heart-health-monitoring-via-smartphone-camera": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations": "2026-09-30T17:33:00+00:00",
+    "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": "2026-12-23T23:00:01+00:00",
     "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/unlocking-dependable-responses-with-gemini-enterprise-agent-platforms-agentic-rag": "2026-09-30T17:33:00+00:00",
     "https://research.google/blog/unlocking-health-insights-estimating-advanced-walking-metrics-with-smartwatches": "2026-09-30T17:33:00+00:00",
@@ -9304,6 +9433,7 @@
     "t:superchargingtransformerresidualconnections": "2026-11-23T23:00:01+00:00",
     "t:thesleepframeworkanewwayforllmstoretainknowledgeincontinuallearning": "2026-10-27T23:00:01+00:00",
     "t:towardprovablyprivatelearningfromfederateddata": "2026-10-02T23:00:01+00:00",
+    "t:transformingrawnmrspectraintoprecisemolecularstructures": "2026-12-23T23:00:01+00:00",
     "t:unlockingearthaisplanetarygeospatialfoundationmodelsforglobalpublichealth": "2026-10-06T23:00:01+00:00",
     "t:usingwearablestoenablecardiovascularkidneymetabolicckmriskprofilingforpersonalizedcoaching": "2026-11-11T23:00:01+00:00",
     "t:verifiablesocialreasoningforllmassistants": "2026-11-25T23:00:01+00:00",
@@ -9483,6 +9613,7 @@
     "hf:datasets:nvidia/video-to-data-object-assets": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/video-to-data-robot-dexterity-task-library-and-dataset": "2026-09-30T17:33:00+00:00",
     "hf:datasets:nvidia/video_to_data_challenge": "2026-09-30T17:33:00+00:00",
+    "hf:models:nvidia/adept": "2026-12-23T23:00:01+00:00",
     "hf:models:nvidia/aerial-isac-neural-mti": "2026-12-01T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_pick_ssd_n17_40000": "2026-10-09T23:00:01+00:00",
     "hf:models:nvidia/agile_one_s_pick_ssd_n17_58000": "2026-10-09T23:00:01+00:00",
@@ -10959,6 +11090,7 @@
     "https://openai.com/index/amplitude": "2026-11-12T23:00:01+00:00",
     "https://openai.com/index/an-alien-mind": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/anima": "2026-10-27T23:00:01+00:00",
+    "https://openai.com/index/animating-worlds": "2026-12-23T23:00:01+00:00",
     "https://openai.com/index/announcing-devday-2025": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/announcing-openai-devday": "2026-09-30T17:33:00+00:00",
     "https://openai.com/index/announcing-the-stargate-project": "2026-09-30T17:33:00+00:00",
