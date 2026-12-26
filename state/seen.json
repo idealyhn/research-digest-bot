@@ -19,8 +19,8 @@
      0
     ],
     "arxiv-robotics": [
-     400,
-     97
+     307,
+     0
     ],
     "bostondynamics-blog": [
      12,
@@ -56,10 +56,10 @@
     ],
     "gh-meta": [
      74,
-     1
+     0
     ],
     "gh-nvidia": [
-     70,
+     74,
      0
     ],
     "gh-nvlabs": [
@@ -131,7 +131,7 @@
      0
     ],
     "pi-blog": [
-     30,
+     31,
      0
     ],
     "skild-blog": [
@@ -144,7 +144,7 @@
     ],
     "tri-news": [
      100,
-     1
+     0
     ],
     "unitree-youtube": [
      15,
@@ -152,15 +152,15 @@
     ]
    },
    "errors": {},
-   "items_posted": 3,
-   "run": "2026-12-25T22:41:38+00:00",
+   "items_posted": 0,
+   "run": "2026-12-26T22:41:45+00:00",
    "warnings": {
     "meta-ai-blog": "primary failed (400 Client Error: Bad Request for url: https://ai.meta.com/blog/); used gnews fallback",
     "pi-blog": "primary failed (HTTPSConnectionPool(host='www.pi.website', port=443): Max retries exceeded with url: /blog (Caused by ResponseError('too many 429 error responses'))); used gnews fallback",
     "tri-news": "primary failed (403 Client Error: Forbidden for url: https://www.tri.global/rss.xml); used gnews fallback"
    }
   },
-  "last_run": "2026-12-25T22:41:38.021122+00:00"
+  "last_run": "2026-12-26T22:41:45.547246+00:00"
  },
  "sources": {
   "1x-discover": {
